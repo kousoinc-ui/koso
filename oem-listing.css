@@ -1,0 +1,28 @@
+/* External OEM directory listing */
+.oem-listing {
+  box-sizing: border-box;
+  padding: 32px 20px 40px;
+  background: #fff;
+  color: #333;
+  text-align: center;
+}
+.oem-listing p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: .04em;
+}
+.oem-listing a {
+  display: block;
+  width: min(100%, 468px);
+  margin: 0 auto;
+}
+.oem-listing a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.oem-listing img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
