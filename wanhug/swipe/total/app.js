@@ -59,7 +59,7 @@ function update(index){
  $('previous').disabled=current===0;$('next').disabled=current===pages.length-1;
  $('footer-next').textContent=current===pages.length-1?'最初から ↑':'続きを読む ↑';
  if(current>0)$('swipe-hint').classList.add('dismissed');
- if(changed){$('announcement').textContent=`${current+1} / ${pages.length}。${pages[current].title}`;history.replaceState(null,'',`#page=${current+1}`);}
+ if(changed){$('announcement').textContent=`${current+1} / ${pages.length}。${pages[current].title}`;history.replaceState(null,'',`${location.pathname}${location.search}#page=${current+1}`);}
  scheduleStable();
  for(let i=current+1;i<=Math.min(current+2,pages.length-1);i++){const img=slides.children[i].querySelector('img');if(img)img.loading='eager';}
 }
