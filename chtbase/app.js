@@ -105,39 +105,18 @@ motionSwitch.addEventListener("click", () => {
 });
 setParallax();
 
-const galleryViews = {
-  studio: {
-    file: "studio.webp",
-    alt: "木のテーブルと椅子を配したスタジオ内観のイメージ",
-    dimensions: [1536, 1024],
-    caption: "作業会やポップアップ、ワークショップなど、企画に合わせて使えるスペースです。"
-  },
-  work: {
-    file: "work.webp",
-    alt: "ノートパソコンで作業する人とそばで過ごす犬",
-    dimensions: [768, 1024],
-    caption: "愛犬と過ごしながら、短時間の作業や打ち合わせに使える共用利用です。"
-  },
-  photo: {
-    file: "photo.webp",
-    alt: "スカーフを着けてフォトブースに座るダックスフンド",
-    dimensions: [768, 1024],
-    caption: "ペットの記念写真や、ペット用品の商品撮影に使えるフォトブースです。"
-  }
-};
 const galleryImage = document.querySelector("#gallery-image");
 const galleryCaption = document.querySelector("#gallery-caption");
 const galleryButtons = [...document.querySelectorAll(".gallery-choice")];
 
 galleryButtons.forEach((button) => button.addEventListener("click", () => {
   const key = button.dataset.gallery;
-  const view = galleryViews[key];
+  const caption = button.dataset.caption;
   galleryButtons.forEach((choice) => choice.setAttribute("aria-pressed", String(choice === button)));
-  galleryImage.alt = view.alt;
-  [galleryImage.width, galleryImage.height] = view.dimensions;
+  galleryImage.alt = caption;
   galleryImage.dataset.gallery = key;
-  galleryImage.src = "assets/" + view.file;
-  galleryCaption.textContent = view.caption;
+  galleryImage.src = "assets/" + key + ".webp";
+  galleryCaption.textContent = caption;
 }));
 
 const links = window.CHT_LINKS || {};
@@ -182,4 +161,21 @@ const mapUrl = contactUrl("mapsEmbed");
 if (mapUrl) {
   mapFrame.src = mapUrl;
   mapFrame.hidden = false;
+}
+
+const networkPanel = document.querySelector(".network");
+if (networkPanel && "IntersectionObserver" in window) {
+  const speeds = networkPanel.querySelectorAll("[data-speed]");
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    const start = performance.now();
+    function render(now) {
+      const progress = motionPaused || reducedMotion.matches ? 1 : Math.min(1, (now - start) / 650);
+      for (const value of speeds) value.textContent = Math.round(Number(value.dataset.speed) * progress);
+      if (progress < 1) requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+  });
+  observer.observe(networkPanel);
 }
