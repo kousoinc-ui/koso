@@ -176,3 +176,10 @@ if (contactUrl("line") && links.lineQr) {
   img.addEventListener("load", () => { qr.hidden = false; });
   img.src = links.lineQr;
 }
+
+const mapFrame = document.querySelector(".access-map");
+const mapUrl = contactUrl("mapsEmbed");
+if (mapUrl) {
+  mapFrame.src = mapUrl;
+  mapFrame.hidden = false;
+}
