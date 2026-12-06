@@ -42,7 +42,6 @@ const pointerMotion = matchMedia("(hover: hover) and (pointer: fine)");
 const motionSwitch = document.querySelector(".motion-switch");
 const hero = document.querySelector(".hero");
 const heroImage = document.querySelector(".hero-img");
-const stamp = document.querySelector(".pet-stamp");
 let motionPaused = false;
 
 if ("IntersectionObserver" in window && !reducedMotion.matches) {
@@ -60,8 +59,6 @@ if ("IntersectionObserver" in window && !reducedMotion.matches) {
 function resetPointer() {
   heroImage.style.removeProperty("--mx");
   heroImage.style.removeProperty("--my");
-  stamp.style.removeProperty("--stamp-x");
-  stamp.style.removeProperty("--stamp-y");
 }
 
 hero.addEventListener("pointermove", (event) => {
@@ -71,8 +68,6 @@ hero.addEventListener("pointermove", (event) => {
   const y = (event.clientY - bounds.top) / bounds.height - 0.5;
   heroImage.style.setProperty("--mx", (x * -21) + "px");
   heroImage.style.setProperty("--my", (y * -17) + "px");
-  stamp.style.setProperty("--stamp-x", (x * 24) + "px");
-  stamp.style.setProperty("--stamp-y", (y * 24) + "px");
 });
 hero.addEventListener("pointerleave", resetPointer);
 
