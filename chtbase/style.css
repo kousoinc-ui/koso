@@ -539,3 +539,9 @@ a.channel-action:hover { background: var(--ink); transform: translateY(-2px); }
 .access-exterior {margin:1.1rem 0;max-width:26rem}
 .access-exterior img {width:100%;height:auto;border-radius:.65rem}
 @media(max-width:760px){.amenity-grid{grid-template-columns:1fr;gap:1.5rem}}
+
+.gallery-photo img[data-gallery="entrance"], .access-exterior img {
+  object-fit: cover;
+  object-position: 50% 40%;
+}
+.access-exterior img { aspect-ratio: 4 / 3; }
