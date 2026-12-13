@@ -128,7 +128,7 @@
 
 .sub-hero span,
 .enzyme-hero-copy span,
-.wankoso-hero-copy span,
+.wankoso-hero-copy > span,
 .hagumi-hero-copy span,
 .pet-health-hero-copy span {
   display: block;
@@ -1006,8 +1006,8 @@
 
 .wankoso-showcase-pack {
   display: block;
-  width: min(62%, 280px);
-  max-height: 350px;
+  width: 100%;
+  height: min(34vw, 340px);
   object-fit: contain;
   filter: drop-shadow(0 24px 28px rgba(45, 35, 25, 0.16));
 }
@@ -1851,8 +1851,7 @@
   }
 
   .wankoso-showcase-pack {
-    width: min(64%, 230px);
-    max-height: 300px;
+    height: min(68vw, 280px);
   }
 
   .wankoso-showcase-label {
@@ -1980,17 +1979,20 @@
 
 .wankoso-product-stage {
   position: relative;
-  min-height: min(690px, 72vh);
+  width: min(100%, 840px);
+  aspect-ratio: 6 / 5;
+  margin: 0 auto 16px;
+  container-type: inline-size;
   isolation: isolate;
 }
 
-.wankoso-stage-word {
+.wankoso-product-stage .wankoso-stage-word {
   position: absolute;
   z-index: -2;
   left: 2%;
   top: 44%;
   font-family: var(--en);
-  font-size: clamp(4.2rem, 9vw, 10rem);
+  font-size: 16cqw;
   font-weight: 800;
   line-height: 0.75;
   letter-spacing: -0.06em;
@@ -2008,7 +2010,7 @@
 }
 
 .orbit-mint {
-  width: clamp(300px, 34vw, 520px);
+  width: 67%;
   aspect-ratio: 1;
   left: 3%;
   top: 1%;
@@ -2016,7 +2018,7 @@
 }
 
 .orbit-orange {
-  width: clamp(260px, 29vw, 440px);
+  width: 58%;
   aspect-ratio: 1;
   right: 1%;
   bottom: 4%;
@@ -2032,29 +2034,32 @@
   transition: transform 1.2s var(--ease);
 }
 
+/* Both pouches fill their canvas vertically, but only one has wide transparent sides. */
+.wankoso-stage-total,
+.wankoso-stage-kidney {
+  top: 7%;
+  width: 54%;
+  aspect-ratio: 1;
+  translate: -50% 0;
+}
+
 .wankoso-stage-total {
   z-index: 2;
-  width: min(43%, 360px);
-  max-height: 86%;
-  left: 17%;
-  top: 12%;
+  left: 33%;
   transform: rotate(-5deg);
 }
 
 .wankoso-stage-kidney {
   z-index: 1;
-  width: min(34%, 290px);
-  max-height: 77%;
-  right: 11%;
-  top: 13%;
+  left: 72%;
   transform: rotate(4deg);
 }
 
 .wankoso-stage-stick {
   z-index: 3;
-  width: min(60%, 540px);
-  right: 2%;
-  bottom: 5%;
+  width: 57%;
+  right: 5%;
+  bottom: 10%;
   transform: rotate(-8deg);
 }
 
@@ -2062,8 +2067,8 @@
   position: absolute;
   z-index: 4;
   left: 0;
-  bottom: 5%;
-  width: clamp(128px, 14vw, 205px);
+  bottom: 9%;
+  width: 26%;
   aspect-ratio: 1;
   border: 7px solid rgba(255, 255, 255, 0.82);
   border-radius: 50%;
@@ -2156,8 +2161,6 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
   .wankoso-story-hero {
     grid-template-columns: minmax(270px, 0.8fr) minmax(430px, 1.2fr);
   }
-
-  .wankoso-product-stage { min-height: 570px; }
 }
 
 @media (max-width: 900px) {
@@ -2168,20 +2171,19 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
   }
 
   .wankoso-story-hero .wankoso-hero-copy { max-width: 680px; }
-  .wankoso-product-stage { min-height: min(670px, 84vw); }
   .wankoso-story-hero::after { inset-inline: 1.2rem; }
 }
 
 @media (max-width: 600px) {
   .wankoso-brand-logo { width: 145px; }
-  .wankoso-story-hero .wankoso-hero-copy h1 { font-size: 2.25rem; }
   .wankoso-hero-actions { display: grid; }
   .wankoso-hero-actions a { width: 100%; }
-  .wankoso-product-stage { min-height: 520px; margin-inline: -0.5rem; }
-  .wankoso-stage-total { width: 40%; left: 17%; }
-  .wankoso-stage-kidney { width: 37%; right: 7%; }
-  .wankoso-stage-stick { width: 68%; right: -2%; bottom: 7%; }
-  .wankoso-video-orb { width: 120px; left: -0.2rem; bottom: 4%; border-width: 5px; }
+  .wankoso-product-stage { aspect-ratio: 1; margin-bottom: 20px; }
+  .wankoso-stage-total, .wankoso-stage-kidney { width: 60%; }
+  .wankoso-stage-total { left: 28%; }
+  .wankoso-stage-kidney { left: 72%; }
+  .wankoso-stage-stick { width: 62%; right: 1%; bottom: 12%; }
+  .wankoso-video-orb { width: 31%; bottom: 11%; border-width: 5px; }
   .wankoso-hero-facts > div { display: block; }
   .wankoso-hero-facts span { display: block; margin-top: 0.3rem; }
 }
@@ -3036,8 +3038,9 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
   position: relative;
   z-index: 1;
   display: block;
-  width: min(58%, 290px);
-  max-height: 350px;
+  width: 100%;
+  height: min(36vw, 340px);
+  min-width: 0;
   object-fit: contain;
   filter: drop-shadow(0 26px 28px rgba(75, 36, 23, 0.18));
   transition: transform 0.65s var(--ease);
@@ -3144,8 +3147,8 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
 
 .wanko-formula-head img {
   justify-self: center;
-  width: min(100%, 220px);
-  max-height: 230px;
+  width: min(100%, 230px);
+  aspect-ratio: 1;
   object-fit: contain;
   filter: drop-shadow(0 18px 22px rgba(75, 36, 23, 0.14));
 }
@@ -3271,9 +3274,9 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
   .wanko-formula-more .wankoso-component-list { grid-template-columns: 1fr; }
   .wanko-compare-card { grid-template-rows: minmax(320px, auto) auto; }
   .wanko-compare-visual { min-height: 320px; }
-  .wanko-compare-visual img { max-height: 285px; }
+  .wanko-compare-visual img { height: min(76vw, 280px); }
   .wanko-formula-head { grid-template-columns: 1fr minmax(100px, 0.35fr); }
-  .wanko-formula-head img { max-height: 160px; }
+  .wanko-formula-head img { width: min(100%, 160px); }
   .wanko-spec-values,
   .wanko-formula.kidney .wanko-spec-values { grid-template-columns: repeat(2, 1fr); }
   .wanko-spec-values > div:nth-child(3n) { border-right: 1px solid rgba(75, 36, 23, 0.18); }
@@ -3285,7 +3288,7 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
 
 @media (max-width: 420px) {
   .wanko-formula-head { grid-template-columns: 1fr; }
-  .wanko-formula-head img { grid-row: 1; width: 130px; }
+  .wanko-formula-head img { grid-row: 1; width: 160px; }
 }
 
 /* ---------- hagumi enzyme story ---------- */
@@ -4113,8 +4116,8 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
     max-width: 760px;
   }
 
-  .wankoso-product-stage {
-    min-height: min(700px, 68vw);
+  .wankoso-story-hero .wankoso-hero-copy h1 {
+    font-size: clamp(1.5rem, 8vw, 3.05rem);
   }
 }
 
