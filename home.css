@@ -1375,6 +1375,10 @@ a:hover .btn-circle i::after {
     background: var(--white);
   }
 
+  body.menu-open .gh .gh-burger span {
+    background: var(--ink);
+  }
+
   .gh-menu {
     justify-content: flex-start;
     padding: 5.5rem 6vw calc(1.5rem + env(safe-area-inset-bottom));
