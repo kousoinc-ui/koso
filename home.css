@@ -1978,3 +1978,41 @@ a:hover .btn-circle i::after {
     box-shadow: none;
   }
 }
+
+/* Keep the full 941 × 1672 photograph in portrait. Extend the sky
+   behind the headline on taller screens without stretching the photo. */
+@media (max-width: 600px) and (orientation: portrait) {
+  .home .hero {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 941 / 1672;
+    min-height: 100svh;
+    background: #fcfbf6;
+  }
+
+  .home .hero-media {
+    top: auto;
+    width: 100%;
+    aspect-ratio: 941 / 1672;
+  }
+
+  .home .hero-slide:first-child {
+    background-position: center bottom;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .home .hero-media::after {
+    background: linear-gradient(
+      to bottom,
+      #fcfbf6 0%,
+      rgba(252, 251, 246, 0.88) 24%,
+      rgba(252, 251, 246, 0.52) 36%,
+      transparent 49%
+    );
+  }
+
+  .home .hero-copy {
+    padding-top: clamp(5.25rem, 13svh, 9rem);
+  }
+}
