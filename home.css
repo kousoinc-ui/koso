@@ -1370,6 +1370,40 @@ a:hover .btn-circle i::after {
 /* ---------- responsive ---------- */
 
 @media (max-width: 900px) {
+  /* Anchor long menus below the fixed header, even in landscape. */
+  body.menu-open .gh {
+    background: var(--white);
+  }
+
+  .gh-menu {
+    justify-content: flex-start;
+    padding: 5.5rem 6vw calc(1.5rem + env(safe-area-inset-bottom));
+    overscroll-behavior: contain;
+  }
+
+  .gh-menu nav {
+    flex: none;
+    margin-block-start: auto;
+    gap: 0.2rem;
+  }
+
+  .gh-menu a {
+    min-height: 44px;
+    align-items: center;
+    font-size: clamp(1.25rem, min(7vw, 3.6svh), 2rem);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .gh-menu a span {
+    flex: 0 0 1.6rem;
+  }
+
+  .gh-menu-note {
+    margin-block: 1rem auto;
+    letter-spacing: 0.04em;
+  }
+
   .gh-nav,
   .gh-cta {
     display: none;
@@ -1419,6 +1453,62 @@ a:hover .btn-circle i::after {
 }
 
 @media (max-width: 600px) {
+  .home .sec-head h2,
+  .home .company-copy h2,
+  .home .contact h2 {
+    font-size: clamp(1.25rem, 6.35vw, 2rem);
+    letter-spacing: 0.02em;
+    line-height: 1.55;
+    text-wrap: balance;
+  }
+
+  .home .mission-body h2 {
+    font-size: clamp(1.4rem, 7.4vw, 2rem);
+    letter-spacing: 0.02em;
+  }
+
+  .home .biz-meta,
+  .home .know-card {
+    padding: 1.25rem 5vw 1.5rem;
+  }
+
+  .home .biz-meta h3,
+  .home .know-card h3 {
+    font-size: clamp(1rem, 4.9vw, 1.2rem);
+    letter-spacing: 0.02em;
+    text-wrap: balance;
+  }
+
+  .gf-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1rem;
+  }
+
+  .gf-nav > div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .gf-nav a {
+    padding-block: 0.55rem;
+    overflow-wrap: anywhere;
+  }
+
+  .gf-bottom {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .gf-bottom .gf-bottom-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+  }
+
   .hero::before {
     inset: 5.2rem 0.8rem 1rem;
   }
@@ -1490,8 +1580,8 @@ a:hover .btn-circle i::after {
   }
 
   .mosaic-copy strong {
-    font-size: clamp(3rem, 15vw, 5rem);
-    line-height: 0.9;
+    font-size: clamp(2.4rem, 12.8vw, 4.5rem);
+    line-height: 1;
   }
 
   .mosaic-jp {
@@ -1624,7 +1714,7 @@ a:hover .btn-circle i::after {
 
 @media (max-width: 600px) {
   .home .hero {
-    min-height: 100svh;
+    min-height: 23rem;
   }
 
   .home .hero-slide:first-child {
@@ -1655,7 +1745,7 @@ a:hover .btn-circle i::after {
     z-index: 2;
     width: 100%;
     height: auto;
-    padding: clamp(8rem, 18svh, 10rem) 1.65rem 0;
+    padding: clamp(6rem, 17svh, 10rem) 6vw 0;
     overflow: visible;
     clip: auto;
     clip-path: none;
@@ -1663,7 +1753,7 @@ a:hover .btn-circle i::after {
   }
 
   .home .hero h1 {
-    font-size: clamp(1.5rem, 6.5vw, 2.05rem);
+    font-size: clamp(1.5rem, 7.4vw, 2.05rem);
     line-height: 1.5;
     letter-spacing: 0.02em;
   }
@@ -1680,8 +1770,9 @@ a:hover .btn-circle i::after {
   }
 
   .home .hero-en {
-    max-width: 20rem;
-    margin-top: 1.25rem;
+    max-width: 100%;
+    text-wrap: balance;
+    margin-top: 1rem;
     font-size: 0.74rem;
     line-height: 1.6;
     letter-spacing: 0.04em;
