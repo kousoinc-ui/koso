@@ -852,6 +852,7 @@ a:hover .btn-circle i::after {
 /* ---------- mission ---------- */
 
 .mission {
+  overflow-x: clip;
   position: relative;
 }
 
