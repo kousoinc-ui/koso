@@ -3198,6 +3198,27 @@ body.is-ready .wankoso-video-orb { animation: wankoOrbIn 0.9s 0.75s var(--ease) 
   border-color: rgba(75, 36, 23, 0.2);
 }
 
+.wanko-guide {
+  max-width: 960px;
+  scroll-margin-top: 6rem;
+}
+
+.wanko-guide .wanko-formula-more {
+  margin-top: 0;
+  border-top: 0;
+}
+
+.wanko-guide details p {
+  margin: 0 0 1.5rem;
+  line-height: 1.9;
+}
+
+.wanko-guide a,
+.wanko-guide-link {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
 .wanko-formula-more > div { padding: 1.2rem 0 2rem; animation: panelIn 0.5s var(--ease); }
 
 .wanko-formula-more .wankoso-component-list article {
