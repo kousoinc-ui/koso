@@ -7,3 +7,17 @@
 @media(min-width:761px) and (max-width:1050px){.site-header{gap:18px}.site-header nav{gap:18px;font-size:12px}.header-actions{gap:16px}.nav-contact{padding:10px 18px;gap:18px}}
 @media(max-width:760px){.header-actions{gap:13px}.language-switch{font-size:11px;gap:6px}.nav-contact{padding-inline:14px;gap:13px}}
 @media(max-width:370px){.header-actions{gap:10px}.site-header{gap:10px}.nav-contact{padding-inline:12px;gap:10px}.nav-contact>span{display:none}.wordmark{font-size:26px}.wordmark small{font-size:5px}}
+
+@media (max-width: 480px) {
+  .site-header .header-actions {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .site-header .language-switch a {
+    padding-block: 4px;
+  }
+  .site-header .nav-contact {
+    padding-block: 6px;
+    white-space: nowrap;
+  }
+}
