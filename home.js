@@ -341,3 +341,9 @@ document.querySelectorAll(".home [data-home-link]").forEach((link) => {
     }
   });
 });
+
+document.querySelector("[data-oem-email]")?.addEventListener("click", () => {
+  if (typeof window.gtag === "function") {
+    window.gtag("event", "oem_email_start", { product_type: "drink" });
+  }
+});
