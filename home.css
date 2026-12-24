@@ -1024,7 +1024,7 @@ a:hover .btn-circle i::after {
 }
 
 .brand-row[href="hagumi.html"] .brand-img img {
-  object-position: center 40%;
+  aspect-ratio: 1;
 }
 
 .brand-row:hover .brand-img img {
