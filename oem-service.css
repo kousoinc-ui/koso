@@ -1,0 +1,110 @@
+/* Loaded only on the OEM service overview. */
+body.oem-page {
+  --paper: #faf9f4;
+  --oem-deep: #223e33;
+  --oem-muted: #48574e;
+  --accent: #87642f;
+  --mincho: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+  background: var(--paper);
+}
+.oem-page .gh { background: #faf9f4f5; }
+.oem-page main { color: var(--oem-deep); }
+.oem-page main h1, .oem-page main section h2, .oem-page main section article h3 {
+  font-family: var(--mincho);
+  font-weight: 500;
+  letter-spacing: .045em;
+  line-height: 1.6;
+}
+.oem-page .oem-hero {
+  grid-template-columns: 44fr 56fr;
+  gap: 3vw;
+  padding-block: 1.5vw 5vw;
+}
+.oem-hero-copy { padding-left: 1.5vw; }
+.oem-page .oem-hero h1 { font-size: clamp(28px, 3.75vw, 54px); }
+.oem-page .oem-hero .oem-eyebrow, .oem-page .section .section-kicker {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--accent);
+  font: 500 12px/1.6 var(--en);
+  letter-spacing: .17em;
+  text-transform: uppercase;
+  margin-bottom: 1.4rem;
+}
+.oem-page .oem-hero .oem-eyebrow::before, .oem-page .section-kicker::before {
+  content: "";
+  width: 3rem;
+  height: 1px;
+  background: #b29867;
+}
+.oem-page .oem-hero-description { max-width: 28em; text-wrap: balance; font-size: clamp(14px,1.08vw,17px); letter-spacing: .05em; }
+.oem-page .oem-hero-note { font-size: 12px; }
+.oem-page .oem-hero-visual {
+  height: clamp(430px, 69svh, 49vw);
+  overflow: visible;
+  background: none;
+  isolation: isolate;
+  margin: 0;
+}
+.oem-hero-visual img, .oem-hero-visual::after { border-radius: 50% 50% 2px 2px / 42% 42% 2px 2px; }
+.oem-hero-visual img { object-position: 74% center; }
+.oem-hero-visual::after {
+  inset: 1vw -1vw -1vw 1vw;
+  border: 1px solid #b398686e;
+  background: none;
+  z-index: -1;
+}
+.oem-page main section .oem-button {
+  border-radius: 100px;
+  background: var(--oem-deep);
+  font-weight: 500;
+  padding: 1.1rem 1.55rem;
+  gap: 1.8rem;
+}
+.oem-page main section .oem-button:hover { background: #415c47; }
+.oem-page .oem-index { background: transparent; }
+.oem-page .oem-index span, .oem-page .feature-grid span, .oem-page .flow-num {
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.oem-page .oem-index span { font-size: 16px; }
+.oem-page .oem-intro { display: grid; grid-template-columns: .95fr 1.05fr; gap: 7vw; align-items: center; }
+.extract-photo { margin: 0; }
+.extract-photo img { width: 100%; aspect-ratio: 1.18; object-fit: cover; border-radius: 2px 24% 2px 2px; }
+.oem-page .oem-intro h2 { margin-bottom: 1.4rem; }
+.oem-page .oem-intro p + p { margin-top: 1rem; }
+.oem-page .section p { line-height: 2; }
+.oem-page .oem-pet-entry {
+  width: 88%;
+  max-width: 1152px;
+  background: #efede3;
+  border: none;
+  padding: clamp(26px,4vw,64px);
+}
+.oem-page .oem-pet-entry h2 { color: var(--oem-deep); font-weight: 500; }
+.oem-page .oem-strengths { background: #edf0e8; }
+.oem-page .oem-cat-grid article, .oem-page .oem-case-card { border-radius: 2px; }
+.oem-page .oem-case-pet-link { display: flex; flex-wrap: wrap; gap: 1rem 2rem; font-size: .88rem; }
+.oem-page .oem-cta h2 { color: white; }
+@media (max-width: 900px) {
+  .oem-page .oem-hero { grid-template-columns: 1fr 1fr; }
+  .oem-hero-copy { padding: 0; }
+  .oem-page .oem-pet-entry { grid-template-columns: 1fr 28%; gap: 1rem; }
+  .oem-pet-entry img { max-width: 100%; }
+}
+@media (max-width: 700px) {
+  .oem-page .oem-hero, .oem-page .oem-intro, .oem-page .oem-pet-entry { grid-template-columns: 1fr; gap: 2rem; }
+  .oem-page .oem-hero { padding-block: 26px 40px; }
+  .oem-page .oem-hero h1 { font-size: min(8.7vw, 46px); }
+  .oem-page .oem-hero-description { margin-top: 1rem; max-width: none; }
+  .oem-page .oem-hero-visual { height: min(78vw, 420px); }
+  .oem-page .oem-hero .oem-eyebrow { margin-bottom: 1rem; }
+  .oem-page main section .oem-button { gap: 1rem; padding: .95rem 1.2rem; margin-top: 1.3rem; }
+  .oem-page .oem-index a { gap: .45rem; font-size: 11px; }
+  .oem-page .oem-index span { font-size: 13px; }
+  .oem-page .oem-intro { padding-block: 4rem; }
+  .extract-photo img { aspect-ratio: 1.65; }
+  .oem-page main section h2 { font-size: clamp(19px, 5.8vw, 29px); }
+}
