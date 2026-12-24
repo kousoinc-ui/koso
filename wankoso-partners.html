@@ -20,7 +20,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home.css?v=partners2" />
   <link rel="stylesheet" href="subpage.css" />
   <link rel="stylesheet" href="oem.css" />
 <!-- Google Analytics 4: KOUSO Inc. -->
@@ -41,6 +41,7 @@
     .oem-page #oem-contact { scroll-margin-top: 5rem; }
     .oem-hero .oem-hero-copy h1 { font-size: clamp(1.25rem, 4vw, 3.4rem); }
   </style>
+  <script defer src="footer-nav.js"></script>
 </head>
 
 <body class="sub-page oem-page">
@@ -49,14 +50,13 @@
       <img src="assets/logo.png" alt="酵素株式会社" />
     </a>
     <nav class="gh-nav" aria-label="グローバルナビゲーション">
-      <a href="index.html#business">Business</a>
-      <a href="oem.html">OEM</a>
-      <a href="news.html">News</a>
-      <a href="enzyme.html">Enzyme</a>
-      <a href="research/canine-fermentation-metabolites/">Research</a>
-      <a href="company.html">Company</a>
+      <a href="wankoso-partners.html" aria-current="page">共同開発</a>
+      <a href="oem.html">OEM・商品開発</a>
+      <a href="index.html#brands">ブランド</a>
+      <a href="index.html#knowledge">研究・技術</a>
+      <a href="company.html">企業情報</a>
     </nav>
-    <a class="gh-cta" href="#oem-contact">Contact</a>
+    <a class="gh-cta" href="#oem-contact">お問い合わせ</a>
     <button class="gh-burger" id="ghBurger" aria-label="メニューを開く" aria-expanded="false" aria-controls="ghMenu">
       <span></span><span></span>
     </button>
@@ -64,16 +64,15 @@
 
   <div class="gh-menu" id="ghMenu" aria-hidden="true">
     <nav aria-label="メニュー">
-      <a href="index.html#mission"><span>01</span>Mission</a>
-      <a href="index.html#business"><span>02</span>Business</a>
-      <a href="oem.html"><span>03</span>OEM</a>
-      <a href="index.html#brands"><span>04</span>Brands</a>
-      <a href="enzyme.html"><span>05</span>Enzyme</a>
-      <a href="research/canine-fermentation-metabolites/"><span>R</span>Research</a>
-      <a href="pet-health.html"><span>06</span>Pet Health</a>
-      <a href="news.html"><span>07</span>News</a>
-      <a href="company.html"><span>08</span>Company</a>
-      <a href="#oem-contact"><span>09</span>Contact</a>
+      <a href="wankoso-partners.html" aria-current="page"><span>01</span>共同開発</a>
+      <a href="oem-cases.html"><span>02</span>共同開発事例</a>
+      <a href="oem.html"><span>03</span>OEM・商品開発</a>
+      <a href="pet-supplement-oem.html"><span>04</span>ペットサプリOEM</a>
+      <a href="index.html#brands"><span>05</span>ブランド</a>
+      <a href="index.html#knowledge"><span>06</span>研究・技術</a>
+      <a href="company.html"><span>07</span>企業情報</a>
+      <a href="news.html"><span>08</span>お知らせ</a>
+      <a href="#oem-contact"><span>09</span>お問い合わせ</a>
     </nav>
     <p class="gh-menu-note">Enabling the power that already exists.</p>
   </div>
@@ -169,28 +168,33 @@
         <p>Enabling the power<br />that already exists.</p>
       </div>
       <nav class="gf-nav" aria-label="フッターナビゲーション">
-        <div>
-          <p>Corporate</p>
-          <a href="index.html#mission">Mission</a>
-          <a href="index.html#business">Business</a>
-          <a href="oem.html">OEM</a>
-          <a href="pet-supplement-oem.html">犬用・ペットサプリOEM</a>
-          <a href="news.html">News</a>
-          <a href="company.html">Company</a>
-          <a href="index.html#contact">Contact</a>
-        </div>
-        <div>
-          <p>Brands</p>
-          <a href="https://wanhugplus.com/collections/wankoso">わん酵素</a>
-          <a href="https://wanhugplus.com/collections/hagumi">はぐみ酵素</a>
-        </div>
-        <div>
-          <p>Knowledge</p>
+        <details open>
+          <summary>共同開発・法人向け</summary>
+          <a href="wankoso-partners.html" aria-current="page">共同開発パートナー募集</a>
+          <a href="oem-cases.html">共同開発事例</a>
+          <a href="pet-supplement-oem.html">ペットサプリOEM</a>
+          <a href="oem.html">酵素ドリンクOEM</a>
+        </details>
+        <details open>
+          <summary>ブランド</summary>
+          <a href="wankoso.html">わん酵素</a>
+          <a href="/wanpoka/">ワンポカ</a>
+          <a href="hagumi.html">はぐみ酵素</a>
+          <a href="https://wanhugplus.com/collections/wankoso">わん酵素を購入 ↗</a>
+          <a href="https://wanhugplus.com/collections/hagumi">はぐみ酵素を購入 ↗</a>
+        </details>
+        <details open>
+          <summary>研究・技術</summary>
           <a href="enzyme.html">酵素とは</a>
           <a href="pet-health.html">ペットの健康</a>
-          <a href="wankoso.html">わん酵素の設計</a>
-          <a href="hagumi.html">はぐみ酵素の設計</a>
-        </div>
+          <a href="research/canine-fermentation-metabolites/">犬と発酵の研究</a>
+        </details>
+        <details open>
+          <summary>企業情報</summary>
+          <a href="company.html">会社概要</a>
+          <a href="news.html">お知らせ</a>
+          <a href="index.html#contact">お問い合わせ</a>
+        </details>
       </nav>
     </div>
     <div class="gf-bottom">
