@@ -1,0 +1,63 @@
+/* Partner photography and case study. Motion comes from the OEM overview. */
+.partner-story .studio-images img:first-child {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-position: center;
+}
+.partner-story .studio-images::after {
+  background: linear-gradient(90deg, #172d26f2, #122a22bc 44%, transparent 82%),
+              linear-gradient(0deg, #10281fe0, transparent 32%);
+}
+.partner-story .studio h1 { font-size: clamp(35px, 4.25vw, 76px); line-height: 1.5; }
+.partner-story .studio-copy { text-shadow: 0 1px 14px #0f271d63; }
+.partner-story .studio-copy p { color: white; }
+.partner-path {
+  max-width: 1280px;
+  margin: auto;
+  padding: 1.4rem 5vw;
+  font-size: 12px;
+  color: var(--oem-muted);
+}
+.partner-path a:hover { text-decoration: underline; }
+.partner-story .oem-intro { padding-top: 4vw; }
+.partner-story .oem-strengths {
+  background: linear-gradient(90deg, #12342b 46%, transparent 77%),
+              url("assets/wankoso-cookie.webp") right center / 54% auto no-repeat, #12342b;
+}
+.partner-story .oem-strengths .section-head { max-width: 46%; margin: 0; }
+.partner-story .oem-strengths .section-lead { color: #edf2e9; }
+.partner-story main .oem-strengths .section-head h2 { font-size: clamp(25px,2.45vw,44px); }
+.story-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding-block: .6rem;
+  border-bottom: 1px solid;
+  font-size: .9rem;
+}
+.partner-story .process-film img:nth-child(4) { top: 0; height: 100%; }
+.partner-story .oem-cta h2 { text-wrap: balance; }
+@media (max-width: 1000px) {
+  .partner-story .oem-strengths { background-size: cover, auto 100%; background-position: center, 28vw center; }
+}
+@media (max-width: 700px) {
+  .partner-story .studio h1 { font-size: 7.4vw; }
+  .partner-story .studio-copy p:nth-of-type(2) { font-size: clamp(11px,3.5vw,15px); letter-spacing: .02em; }
+  .partner-story .studio-images::after { background: linear-gradient(0deg,#102d25 0%,#102d25dc 34%,#13291c24 74%); }
+  .partner-story .studio-images img { object-position: 75% center; }
+  .partner-story .studio-images img:first-child { object-position: 45% center; height: 100%; }
+  .partner-story .studio-images { background: #102d25; }
+  .partner-story .oem-strengths { background: #12342b; }
+  .partner-story .oem-strengths .section-head { max-width: none; }
+  .partner-story .oem-strengths::before {
+    content: "";
+    display: block;
+    aspect-ratio: 1.7;
+    background: url("assets/wankoso-cookie.webp") center / cover;
+    margin-bottom: 2rem;
+  }
+  .partner-story .oem-cta h2 { font-size: 6vw; }
+}
+@media (min-width: 901px) and (min-height: 680px) {
+  .partner-story .flow-steps article { min-height: 26svh; }
+}

@@ -32,19 +32,13 @@
   gtag('config', 'G-NP5P6FYBXZ', {allow_google_signals: false, allow_ad_personalization_signals: false});
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
-  <style>
-    .case-photo { margin: 0; }
-    .case-photo img { width: 100%; height: auto; border-radius: 4px; }
-    .case-photo figcaption { margin-top: 0.8rem; color: var(--oem-muted); font-size: 0.85rem; }
-    .case-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 1.5rem; }
-    .case-links a { color: var(--oem-deep); text-decoration: underline; text-underline-offset: 0.3em; }
-    .oem-page #oem-contact { scroll-margin-top: 5rem; }
-    .oem-hero .oem-hero-copy h1 { font-size: clamp(1.25rem, 4vw, 3.4rem); }
-  </style>
+  <link rel="stylesheet" href="oem-service.css" />
+  <link rel="stylesheet" href="partner-story.css" />
+  <script defer src="oem-service.js"></script>
   <script defer src="footer-nav.js"></script>
 </head>
 
-<body class="sub-page oem-page">
+<body class="sub-page oem-page partner-story">
   <header class="gh" id="gh" aria-label="サイトヘッダー">
     <a class="gh-logo" href="index.html" aria-label="酵素株式会社 トップへ">
       <img src="assets/logo.png" alt="酵素株式会社" />
@@ -79,39 +73,58 @@
 
   <main>
     <article>
-      <header class="oem-hero">
-        <div class="oem-hero-copy">
-          <nav class="oem-eyebrow" aria-label="パンくず">
-            <a href="/">ホーム</a> ／ <a href="oem.html">OEM</a> ／ パートナー募集
-          </nav>
-
-          <h1>「わん酵素配合」の<br /><em>共同開発パートナー募集</em></h1>
-          <p class="oem-hero-description">貴社の看板商品に、発酵素材を取り入れてみませんか。犬用おやつやフードを手がける皆さまと、植物性発酵食品「わん酵素」を使った商品を企画し、両社でその魅力を伝えていきます。</p>
-          <nav class="case-links" aria-label="共同開発のご案内">
-            <a href="#oem-contact">共同開発を相談する ↓</a>
-            <a href="wankoso.html">わん酵素とは →</a>
-          </nav>
+      <header class="studio" aria-labelledby="partner-title">
+        <div class="studio-images">
+          <img class="current" src="assets/wankoso-cookie.webp" width="1536" height="1024" alt="わん酵素入り米粉クッキーのきな粉味と紫芋味" fetchpriority="high" />
+          <img src="assets/enzyme-fermented-extract.jpg" alt="発酵エキス" loading="lazy" />
+          <img src="assets/pet-oem-lifestyle.webp" alt="食事を用意する飼い主と犬" loading="lazy" />
         </div>
-        <figure class="case-photo">
-          <img src="assets/wankoso-cookie.webp" width="1536" height="1024" alt="淡い黄色と紫色の丸い米粉クッキー" fetchpriority="high" />
-          <figcaption>米粉クッキー（わん酵素入り）｜きな粉味・紫芋味</figcaption>
-        </figure>
+        <div class="studio-copy">
+          <p>WAN KOSO <span>×</span> YOUR BRAND</p>
+          <h1 id="partner-title">「わん酵素配合」の<br />共同開発パートナー募集</h1>
+          <p>貴社の犬用おやつやフードに、発酵素材を。<br />試作から発売後の発信まで、ご一緒しませんか。</p>
+          <a href="#oem-contact">共同開発を相談する <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="studio-controls" role="group" aria-label="共同開発の写真を選択" hidden>
+          <button aria-pressed="true"><span>01</span> 米粉クッキー</button>
+          <button aria-pressed="false"><span>02</span> 発酵素材</button>
+          <button aria-pressed="false"><span>03</span> 食卓</button>
+        </div>
       </header>
-
+      <nav class="partner-path" aria-label="パンくず">
+        <a href="/">ホーム</a> ／ <a href="oem.html">OEM</a> ／ パートナー募集
+      </nav>
+      <section class="section oem-intro">
+        <figure class="extract-photo">
+          <img src="assets/enzyme-fermented-extract.jpg" alt="容器から流れ落ちる発酵エキス" loading="lazy" />
+        </figure>
+        <div>
+          <p class="section-kicker">Partnership</p>
+          <h2>いつもの味に、<br />発酵という選択肢を。</h2>
+          <p>「わん酵素」は、液体の植物性発酵食品です。貴社が大切にしてきた素材や食感を生かしながら、どの工程で、どのように加えるかを一緒に考えます。</p>
+          <a class="story-link" href="wankoso.html">わん酵素とは →</a>
+        </div>
+      </section>
       <section class="section oem-strengths">
         <div class="section-head">
           <p class="section-kicker">わんこのおやつ工房 Le Ponta × 酵素株式会社</p>
-          <h2>いつものおやつに、発酵素材を。</h2>
+          <h2>米粉クッキーに、わん酵素を。</h2>
           <p class="section-lead">Le Pontaの手作りおやつの製造技術と、酵素株式会社の植物発酵素材を組み合わせて生まれたのが「米粉クッキー（わん酵素入り）」です。きな粉味と紫芋味の2種類で、手から一枚ずつ渡せるおやつに仕上げました。</p>
-          <div class="case-links"><a href="oem-cases.html#cookie">米粉クッキーの開発事例を読む →</a></div>
+          <div><a class="story-link" href="oem-cases.html#cookie">米粉クッキーの開発事例を読む →</a></div>
         </div>
       </section>
 
-      <section class="section oem-process">
+      <section class="section oem-process" id="development">
         <div class="section-head">
-          <p class="section-kicker">Partnership</p>
+          <p class="section-kicker">Process</p>
           <h2>一緒につくる。<br />一緒に届ける。</h2>
           <p class="section-lead">「人気の焼き菓子に新しい味を加えたい」「犬用フードの新シリーズを企画したい」。そんな構想の段階からご相談ください。</p>
+          <div class="process-film" aria-hidden="true">
+            <img class="current" src="assets/mtg.webp" alt="" loading="lazy" />
+            <img src="assets/wankoso-cookie.webp" alt="" loading="lazy" />
+            <img src="assets/pet-oem-private-label.webp" alt="" loading="lazy" />
+            <img src="assets/media.webp" alt="" loading="lazy" />
+          </div>
         </div>
         <div class="flow-steps">
           <article>
