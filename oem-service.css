@@ -55,14 +55,14 @@ body.oem-page {
   background: none;
   z-index: -1;
 }
-.oem-page main section .oem-button {
+.oem-page main :is(.oem-pet-entry, .oem-hero, .oem-categories) .oem-button {
   border-radius: 100px;
   background: var(--oem-deep);
   font-weight: 500;
   padding: 1.1rem 1.55rem;
   gap: 1.8rem;
 }
-.oem-page main section .oem-button:hover { background: #415c47; }
+.oem-page main :is(.oem-pet-entry, .oem-hero, .oem-categories) .oem-button:hover { background: #415c47; }
 .oem-page .oem-index { background: transparent; }
 .oem-page .oem-index span, .oem-page .feature-grid span, .oem-page .flow-num {
   color: var(--accent);
@@ -101,7 +101,7 @@ body.oem-page {
   .oem-page .oem-hero-description { margin-top: 1rem; max-width: none; }
   .oem-page .oem-hero-visual { height: min(78vw, 420px); }
   .oem-page .oem-hero .oem-eyebrow { margin-bottom: 1rem; }
-  .oem-page main section .oem-button { gap: 1rem; padding: .95rem 1.2rem; margin-top: 1.3rem; }
+  .oem-page main :is(.oem-pet-entry, .oem-hero, .oem-categories) .oem-button { gap: 1rem; padding: .95rem 1.2rem; margin-top: 1.3rem; }
   .oem-page .oem-index a { gap: .45rem; font-size: 11px; }
   .oem-page .oem-index span { font-size: 13px; }
   .oem-page .oem-intro { padding-block: 4rem; }
