@@ -15,7 +15,7 @@
   --jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --serif: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --hero-1: url("assets/home-hero-main.png");
+  --hero-1: url("assets/home-hero-main.webp");
   --hero-2: url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2400&q=85");
   --hero-3: url("https://images.unsplash.com/photo-1779249567610-24b34ada3d34?auto=format&fit=crop&w=2400&q=85");
   --hero-4: url("https://images.unsplash.com/photo-1762920738963-002dbf2b4501?auto=format&fit=crop&w=2400&q=85");
@@ -650,7 +650,7 @@ body.is-ready .hero-line:nth-child(2) { animation-delay: 0.38s; }
 }
 
 .mosaic-panel-3 {
-  background-image: url("assets/mtg.jpg");
+  background-image: url("assets/mtg.webp");
   transform: translate3d(var(--panel-3-x), var(--panel-3-y), 0) rotate(var(--panel-3-r));
 }
 
@@ -945,7 +945,7 @@ a:hover .btn-circle i::after {
 
 .biz-pet { background-image: var(--hero-3); }
 .biz-human { background-image: var(--hero-4); }
-.biz-oem { background-image: url("assets/mtg.jpg"); }
+.biz-oem { background-image: url("assets/mtg.webp"); }
 .biz-media { background-image: url("assets/media.webp"); }
 
 .biz-meta {
@@ -1723,7 +1723,7 @@ a:hover .btn-circle i::after {
   }
 
   .home .hero-slide:first-child {
-    background-image: url("assets/home-hero-mobile.png?v=20260913-raw");
+    background-image: url("assets/home-hero-mobile.webp");
     background-position: left center;
     background-size: cover;
   }
