@@ -1019,6 +1019,14 @@ a:hover .btn-circle i::after {
   transition: transform 0.9s var(--ease);
 }
 
+.brand-row[href="wankoso.html"] .brand-img img {
+  object-position: center 55%;
+}
+
+.brand-row[href="hagumi.html"] .brand-img img {
+  aspect-ratio: 1;
+}
+
 .brand-row:hover .brand-img img {
   transform: scale(1.05);
 }
