@@ -1210,6 +1210,23 @@ a:hover .btn-circle i::after {
 
 /* ---------- contact ---------- */
 
+.home .oem-paths {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.home .oem-paths a,
+.home .brand-next a {
+  color: var(--green-deep);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
 .contact {
   text-align: center;
 }
