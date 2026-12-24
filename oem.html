@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="oem-listing.css" />
   <script defer src="footer-nav.js"></script>
   <link rel="stylesheet" href="oem-service.css" />
+  <script defer src="oem-service.js"></script>
 </head>
 
 <body class="sub-page oem-page">
@@ -70,17 +71,23 @@
   </div>
 
   <main>
-    <section class="oem-hero" aria-labelledby="oem-title">
-      <div class="oem-hero-copy">
-        <p class="oem-eyebrow">酵素ドリンク OEM</p>
-        <h1 id="oem-title">発酵のちからを、<br />ブランドの価値に。</h1>
-        <p class="oem-hero-description">人とペットのための酵素ドリンクを、企画から商品化まで。素材選びから配合、試作、包装まで一緒に考えます。</p>
-        <a class="oem-button" href="#oem-contact">商品開発について相談する <span aria-hidden="true">↓</span></a>
-        <p class="oem-hero-note">小ロットのご相談も承ります。費用は要問い合わせです。</p>
+    <section class="studio" aria-labelledby="oem-title">
+      <div class="studio-images">
+        <img class="current" src="assets/wankoso-fermentation.jpg" alt="発酵タンクの前で原料をかき混ぜる作業者" fetchpriority="high" width="2400" height="1350" />
+        <img src="assets/enzyme-fermented-extract.jpg" alt="とろみのある発酵エキス" loading="lazy" />
+        <img src="assets/pet-oem-private-label.webp" alt="パウチやスティックの包装見本" loading="lazy" />
       </div>
-      <figure class="oem-hero-visual">
-        <img src="assets/pet-oem-ingredients.webp" alt="野菜や果物と琥珀色の発酵ドリンク" fetchpriority="high" width="1536" height="1024" />
-      </figure>
+      <div class="studio-copy">
+        <p>OEM <span>/</span> PRODUCT DEVELOPMENT</p>
+        <h1 id="oem-title">発酵の技術で、<br />あなたのブランドを<br />かたちに。</h1>
+        <p>人とペットのための酵素ドリンクOEM。<br />素材選びから試作、製造・包装まで。</p>
+        <a href="#oem-contact">商品開発を相談する <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="studio-controls" role="group" aria-label="工程の写真を選択" hidden>
+        <button aria-pressed="true"><span>01</span> 製造</button>
+        <button aria-pressed="false"><span>02</span> 発酵素材</button>
+        <button aria-pressed="false"><span>03</span> 包装</button>
+      </div>
     </section>
     <nav class="oem-index" aria-label="OEMページ内ナビゲーション">
       <a href="#oem-strengths"><span>01</span>私たちの強み <b aria-hidden="true">↓</b></a>
@@ -147,6 +154,13 @@
           ご相談から商品化まで、5つのステップで進めます。各段階で丁寧に確認しながら、
           無理のないスケジュールで伴走します。
         </p>
+        <div class="process-film" aria-hidden="true">
+          <img class="current" src="assets/mtg.webp" loading="lazy" alt="" />
+          <img src="assets/pet-oem-ingredients.webp" loading="lazy" alt="" />
+          <img src="assets/enzyme-fermented-extract.jpg" loading="lazy" alt="" />
+          <img src="assets/wankoso-fermentation.jpg" loading="lazy" alt="" />
+          <img src="assets/pet-oem-private-label.webp" loading="lazy" alt="" />
+        </div>
       </div>
       <div class="flow-steps">
         <article>
