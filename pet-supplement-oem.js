@@ -23,6 +23,9 @@
     retry.href = href;
     retry.hidden = false;
     status.textContent = 'メール作成を開始します。まだ送信されていません。メールアプリで内容を確認して送信してください。開かない場合は、上記のメールアドレスへ直接ご連絡ください。';
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'oem_email_start', { product_type: 'pet_supplement' });
+    }
     window.location.href = href;
   });
 })();
