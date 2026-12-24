@@ -332,3 +332,12 @@ if (storyVideos.length) {
   );
   storyVideos.forEach((video) => videoObserver.observe(video));
 }
+
+// Track navigation intent separately from orders and received inquiries.
+document.querySelectorAll(".home [data-home-link]").forEach((link) => {
+  link.addEventListener("click", () => {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "home_link_click", { destination: link.dataset.homeLink });
+    }
+  });
+});
