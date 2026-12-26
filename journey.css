@@ -107,3 +107,6 @@
   }
   html:has(.quick-inquiry) { scroll-padding-bottom: 5rem; }
 }
+#received { margin: 2rem auto; padding: 1.5rem; max-width: 620px; border: 1px solid #ffffff80; }
+#received p { color: #fff; }
+#partner-form button:disabled { cursor: wait; opacity: .7; }

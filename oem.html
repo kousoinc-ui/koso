@@ -35,8 +35,8 @@
   <script defer src="footer-nav.js"></script>
   <link rel="stylesheet" href="oem-service.css" />
   <script defer src="oem-service.js"></script>
-  <link rel="stylesheet" href="journey.css?v=contact1" />
-  <script defer src="partner-inquiry.js?v=contact1"></script>
+  <link rel="stylesheet" href="journey.css?v=send1" />
+  <script defer src="partner-inquiry.js?v=send1"></script>
 </head>
 
 <body class="sub-page oem-page">
@@ -308,13 +308,17 @@
           <label>ホームページ・Instagram（任意）<input id="site" maxlength="160" placeholder="URL または @アカウント名" /></label>
           <label>希望数量（任意）<input id="quantity" maxlength="50" placeholder="例　初回は小ロットで検討中" /></label>
           <label>ご相談内容（任意）<textarea id="note" rows="3" maxlength="350" placeholder="商品や販売先、確認したい条件など"></textarea></label>
-          <p>下書きの作成だけでは送信されません。メールアプリで内容を確認し、送信してください。開かない場合は相談文をコピーして下記の宛先にお送りください。</p>
-          <button type="submit">メールの下書きを作成 ↗</button>
+          <p>入力内容は相談への対応に利用し、受付サービスのFormspreeにも保存されます。<a href="privacy.html" target="_blank" rel="noopener"><u>個人情報の取り扱い</u></a>をご確認のうえ送信してください。</p>
+          <button type="submit">相談内容を送信する →</button>
           <button type="button" id="copy-inquiry">相談文をコピー</button>
           <output id="copy-status" aria-live="polite"></output>
           <textarea id="manual-copy" aria-label="手動コピー用の相談文" readonly hidden></textarea>
         </fieldset>
       </form>
+      <div id="received" tabindex="-1" role="status" hidden>
+        <h3>ご相談を受け付けました。</h3>
+        <p>ご入力のメールアドレス宛てに担当者からご連絡します。</p>
+      </div>
       <a id="direct-inquiry" href="mailto:nojiri@kouso-inc.com">メールで直接相談する　nojiri@kouso-inc.com</a>
     </section>
     <a class="quick-inquiry" href="#oem-contact" hidden>商品開発を相談する <span aria-hidden="true">↓</span></a>
