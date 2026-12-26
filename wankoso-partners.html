@@ -34,11 +34,11 @@
   <link rel="stylesheet" href="oem-listing.css" />
   <link rel="stylesheet" href="oem-service.css" />
   <link rel="stylesheet" href="partner-story.css?v=photo1" />
-  <script defer src="oem-service.js?v=photo1"></script>
+  <script defer src="oem-service.js?v=photo2"></script>
   <script defer src="footer-nav.js"></script>
 
   <link rel="stylesheet" href="journey.css?v=visual1" />
-  <link rel="stylesheet" href="oem-editorial.css?v=1" />
+  <link rel="stylesheet" href="oem-editorial.css?v=2" />
   <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
@@ -86,7 +86,7 @@
         <div class="studio-copy">
           <h1 id="partner-title">わん酵素を使った<br />犬用食品の共同開発</h1>
           <p>犬用おやつやフードの開発パートナーを募集しています。今の製法でわん酵素を使えるか、一緒に検討します。</p>
-          <a href="#collab-case">米粉クッキーの事例を見る <span aria-hidden="true">↘</span></a>
+          <a href="#ideas">共同開発の企画例を見る <span aria-hidden="true">↘</span></a>
         </div>
         <div class="studio-controls" role="group" aria-label="共同開発の写真を選択" hidden>
           <button aria-pressed="true"><span>01</span> 米粉クッキー</button>
@@ -104,36 +104,54 @@
         </div>
         <div>
           <h3>わんこのおやつ工房 Le Ponta × 酵素株式会社</h3>
-          <p>Le Pontaの米粉生地に、液体の植物性発酵食品「わん酵素」を加えました。きな粉味と紫芋味の2種類で、愛犬に一枚ずつ手渡せる大きさです。</p>
-          <p>例えば、焼き菓子に発酵液を加えると、生地の水分量が変わります。試作では、焼き上がりの食感や香りを確かめます。</p>
+          <p>Le Pontaの米粉生地に、液体の植物性発酵食品「わん酵素」を加えました。きな粉味と紫芋味の2種類です。</p>
         </div>
       </section>
-      <section class="section ideas" id="ideas" aria-labelledby="ideas-title">
-        <div class="idea-picture">
-          <img src="assets/enzyme-fermented-extract.jpg" alt="容器から流れ落ちる液体の発酵素材" loading="lazy" />
-        </div>
-        <div>
-          <h2 id="ideas-title">わん酵素の使い方</h2>
-          <p>以下は企画例です。実際に配合できるかは、原材料と製造工程を確認して判断します。</p>
-          <dl>
-            <div><dt>米粉パンの生地に混ぜる</dt><dd>発酵液を加えた生地の水分量を調整し、焼き上がりの香りと食感を確かめます。</dd></div>
-            <div><dt>ジャーキーの成形前に練り込む</dt><dd>肉の風味が残る配合を探り、乾燥後の硬さを確認します。</dd></div>
-            <div><dt>ドッグフードに小袋を添える</dt><dd>食べる直前にかける方法です。フード自体の配合を変えずに、セット商品として企画できます。</dd></div>
-          </dl>
-        </div>
-      </section>
+    <section class="section project-picker" id="ideas" aria-labelledby="ideas-title">
+      <h2 id="ideas-title">どの商品に使いたいですか？</h2>
+      <p>気になる企画例を選ぶと、フォームに相談文の例が入ります。</p>
+      <div class="project-options" role="radiogroup" aria-labelledby="ideas-title">
+        <label id="choose-bread">
+          <input type="radio" name="project" value="bread" data-purpose="ingredient" data-draft="犬用米粉パンにわん酵素を混ぜたいです。今の食感を残して試作できますか？" />
+          <img src="assets/plan-rice-bread.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>犬用米粉パン</span>
+          <strong>生地に混ぜる</strong>
+          <small>焼いた後の香りや食感を確認します。</small>
+        </label>
+        <label id="choose-jerky">
+          <input type="radio" name="project" value="jerky" data-purpose="ingredient" data-draft="犬用ジャーキーにわん酵素を練り込めるか、製造工程から相談したいです。" />
+          <img src="assets/plan-jerky.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>犬用ジャーキー</span>
+          <strong>成形前に練り込む</strong>
+          <small>肉の風味と乾燥後の硬さを確かめます。</small>
+        </label>
+        <label id="choose-food">
+          <input type="radio" name="project" value="food" data-purpose="partner" data-draft="いつものドッグフードにわん酵素の小袋を添えたセットを企画できますか？" />
+          <img src="assets/pet-oem-mealtime.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>ドッグフード</span>
+          <strong>小袋を添える</strong>
+          <small>フードはそのままに、別添えのセットを検討します。</small>
+        </label>
+      </div>
+      <p class="photo-credit">写真は企画イメージです。米粉パンとジャーキーは生成画像です。</p>
+      <div class="project-next">
+        <p aria-live="polite">選ばずに進んでも構いません。相談文は自由に編集できます。</p>
+        <a href="#oem-contact">相談フォームへ <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="project-terms">費用・最小ロットは要問い合わせです。</p>
+    </section>
       <section class="section roles">
         <div class="partner-product">
           <img src="assets/wankoso-10ml.png" alt="わん酵素の個包装スティック" loading="lazy" />
         </div>
         <div>
-          <h2>共同開発でできること</h2>
-          <h3>定番商品を生かした新商品の試作</h3>
-          <p>例えば、いつもの米粉パンを季節限定のひと口サイズに。貴社が大切にしている製法を伺い、当社が発酵素材の使い方を提案します。</p>
-          <h3>パッケージでの「わん酵素配合」の表記</h3>
-          <p>売り場で定番品との違いが伝わるように、実際の配合を確認したうえで、商品名やパッケージの表記、ロゴの使用について相談します。</p>
+          <h2>試作から発売のお知らせまで</h2>
+          <h3>試作で確かめること</h3>
+          <p>残したい味や食感を伺い、発酵液を加える工程や量を一緒に考えます。</p>
+          <h3>「わん酵素配合」の表記</h3>
+          <p>実際の配合を確認し、パッケージの表記やロゴの使い方を相談します。</p>
           <h3>両社のお客様に向けた発売のお知らせ</h3>
-          <p>貴社からは製法の工夫を、当社からは素材を選んだ理由を紹介できます。SNSやプレスリリースでの告知は、内容と時期を両社で決めます。</p>
+          <p>SNSやプレスリリースでの共同告知は、内容と時期を両社で決めます。</p>
         </div>
       </section>
       <section class="section oem-process" id="development">

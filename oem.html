@@ -34,9 +34,9 @@
   <link rel="stylesheet" href="oem-listing.css" />
   <script defer src="footer-nav.js"></script>
   <link rel="stylesheet" href="oem-service.css" />
-  <script defer src="oem-service.js?v=photo1"></script>
+  <script defer src="oem-service.js?v=photo2"></script>
   <link rel="stylesheet" href="journey.css?v=visual1" />
-  <link rel="stylesheet" href="oem-editorial.css?v=1" />
+  <link rel="stylesheet" href="oem-editorial.css?v=2" />
   <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
@@ -83,13 +83,45 @@
       <div class="studio-copy">
         <h1 id="oem-title">発酵素材を使った<br />食品のOEM開発</h1>
         <p>人向けの酵素ドリンクや犬用サプリメントの<br />原料選びから試作、製造、包装まで承ります。</p>
-        <a href="#oem-case">商品開発の事例を見る <span aria-hidden="true">↘</span></a>
+        <a href="#methods">相談できることを見る <span aria-hidden="true">↘</span></a>
       </div>
       <div class="studio-controls" role="group" aria-label="工程の写真を選択" hidden>
         <button aria-pressed="true"><span>01</span> 製造</button>
         <button aria-pressed="false"><span>02</span> 発酵素材</button>
         <button aria-pressed="false"><span>03</span> 包装</button>
       </div>
+    </section>
+    <section class="section project-picker" id="methods" aria-labelledby="methods-title">
+      <h2 id="methods-title">どんな商品をつくりたいですか？</h2>
+      <p>近い写真を選ぶと、フォームに相談文の例が入ります。</p>
+      <div class="project-options" role="radiogroup" aria-labelledby="methods-title">
+        <label id="choose-partner">
+          <input type="radio" name="project" value="partner" data-purpose="partner" data-draft="当社の犬用おやつにわん酵素を配合できるか相談したいです。" />
+          <img src="assets/wankoso-cookie.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>共同開発</span>
+          <strong>今のおやつにわん酵素を</strong>
+          <small>いつもの製法で配合できるか、試作方法を検討します。</small>
+        </label>
+        <label id="choose-pb">
+          <input type="radio" name="project" value="pb" data-purpose="pb" data-draft="既存の処方を使って、自社ブランドで販売したいです。選べる容量や包装を教えてください。" />
+          <img src="assets/pet-oem-private-label.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>PB</span>
+          <strong>自社ブランドで販売したい</strong>
+          <small>既存の処方を使い、容量や包装を選びます。</small>
+        </label>
+        <label id="choose-custom">
+          <input type="radio" name="project" value="custom" data-purpose="custom" data-draft="使いたい原料があります。配合や試作の進め方を相談できますか？" />
+          <img src="assets/pet-oem-ingredients.webp" alt="" width="840" height="560" loading="lazy" />
+          <span>オリジナルOEM</span>
+          <strong>原料から選んでつくりたい</strong>
+          <small>使いたい素材や味の希望から、配合と試作の進め方を考えます。</small>
+        </label>
+      </div>
+      <div class="project-next">
+        <p aria-live="polite">選ばずに進んでも構いません。相談文は自由に編集できます。</p>
+        <a href="#oem-contact">相談フォームへ <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="project-terms">費用・最小ロットは要問い合わせです。</p>
     </section>
     <section class="section examples" id="oem-case">
       <h2>発酵素材を使った商品事例</h2>
@@ -157,32 +189,10 @@
       </div>
     </section>
 
-    <section class="section methods" id="methods">
-      <h2>共同開発・PB・OEMの違い</h2>
-      <p>すでに販売中の商品があるか、配合から決めたいかで、開発の進め方が変わります。</p>
-      <dl class="method-list">
-        <div id="choose-partner">
-          <dt>共同開発</dt>
-          <dd>今の商品にわん酵素を加えたい</dd>
-          <dd>今の製法で配合できるかを試作で確認します。「わん酵素配合」の表記や両社での告知もご相談いただけます。</dd>
-        </div>
-        <div id="choose-pb">
-          <dt>PB</dt>
-          <dd>自社ブランドで販売したい</dd>
-          <dd>既存の処方を使い、販売先や使い方に合わせて容量とパッケージを決めます。</dd>
-        </div>
-        <div id="choose-custom">
-          <dt>オリジナルOEM</dt>
-          <dd>原料や配合から決めたい</dd>
-          <dd>自社ブランドの商品として、原料の選定から始めます。試作品の味や香りを確かめながら配合を調整します。</dd>
-        </div>
-      </dl>
-      <p>いずれも費用・最小ロットは要問い合わせです。開発方法が未定でもご相談いただけます。</p>
-    </section>
     <section class="section roles">
       <h2>共同開発での役割分担</h2>
       <div class="photo-notes">
-        <img src="assets/pet-oem-private-label.webp" width="1536" height="1024" alt="パウチと個包装の見本" loading="lazy" />
+        <img src="assets/mtg.webp" width="1536" height="1024" alt="商品開発の打ち合わせイメージ" loading="lazy" />
         <div>
           <h3>貴社からお聞きしたいこと</h3>
           <p>お客様に好評な味や食感、変えたくない製法、いつもの販売先をお聞かせください。</p>
