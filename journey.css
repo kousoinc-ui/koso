@@ -95,3 +95,48 @@
 #received { margin: 2rem auto; padding: 1.5rem; max-width: 620px; border: 1px solid #ffffff80; }
 #received p { color: #fff; }
 #partner-form button:disabled { cursor: wait; opacity: .7; }
+
+/* Side-by-side contributions, with the same reading order at narrow widths. */
+.role-pair { grid-template-columns: repeat(2,minmax(0,1fr)); position: relative; gap: 2px; background: transparent; padding: 0; }
+.role-pair > div { position: relative; isolation: isolate; background: #163c31; padding: clamp(3rem,7vw,6rem) 2rem; align-content: center; height: 100%; }
+.role-pair img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; opacity: .29; }
+.oem-page .role-pair :is(h3,p) { color: white; }
+.role-pair span {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); z-index: 1;
+  display: grid; place-items: center; width: 2em; height: 2em; border-radius: 50%; background: #faf8f1;
+  font: 400 1.65rem/1 Georgia, serif; color: #735324;
+}
+.oem-page .journey-contact {
+  display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1fr);
+  gap: 1.6rem 6vw; align-items: start; text-align: left;
+  padding-inline: max(6vw,calc((100vw - 1240px)/2));
+}
+.consult-intro .section-kicker { color: #ead2a8; margin-bottom: 1rem; }
+.oem-page .consult-intro h2 { font-size: clamp(24px,2.55vw,44px); line-height: 1.6; }
+.consult-intro .oem-contact-copy { margin-inline: 0; line-height: 2; color: #edf2e9; }
+.consult-intro img { display: block; width: 100%; aspect-ratio: 1.55; object-fit: cover; margin-top: 2rem; border-radius: 0 4rem 0 0; }
+.journey-contact #partner-form {
+  width: 100%; max-width: none; min-width: 0; margin: 0; padding: clamp(20px,3vw,48px);
+  background: #fffdf8; border-radius: 4px; color: #193c32;
+}
+#partner-form fieldset { margin: 0; }
+#partner-form legend { font: 500 1.3rem/1.6 var(--mincho); }
+#partner-form :is(input,textarea,select) { background: #fff; border: 1px solid #aab9af; }
+#partner-form :is(p,output) { color: #40584f; }
+#partner-form details { border-color: #b6c1b8; }
+#partner-form .required-mark { margin-left: .65rem; font-size: .7rem; padding: .13rem .45rem; background: #f5e8dc; color: #874129; }
+#partner-form button[type=submit] { background: #193c32; color: white; width: 100%; min-height: 54px; }
+#partner-form #copy-inquiry { display: block; color: #38554b; margin: .5rem auto 0; border: none; text-decoration: underline; }
+#partner-form :focus-visible { outline-color: #976224; }
+#direct-inquiry { grid-column: 2; justify-self: center; }
+.journey-contact #received { margin: 0; }
+@media(max-width:850px) {
+  .oem-page .journey-contact, .role-pair { grid-template-columns: minmax(0,1fr); }
+  .role-pair > div { padding: 3rem 1rem; }
+  .role-pair h3 { font-size: 1.2rem; }
+  .role-pair p { font-size: .85rem; }
+  #direct-inquiry { grid-column: 1; }
+  .consult-intro img { display: none; }
+  .oem-page .consult-intro h2 { font-size: clamp(19px,5.8vw,32px); }
+  .consult-intro .oem-contact-copy { font-size: .88rem; }
+}

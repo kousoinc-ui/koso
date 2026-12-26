@@ -33,11 +33,11 @@
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
   <link rel="stylesheet" href="oem-service.css" />
-  <link rel="stylesheet" href="partner-story.css?v=journey" />
+  <link rel="stylesheet" href="partner-story.css?v=visual1" />
   <script defer src="oem-service.js"></script>
   <script defer src="footer-nav.js"></script>
 
-  <link rel="stylesheet" href="journey.css?v=simple1" />
+  <link rel="stylesheet" href="journey.css?v=visual1" />
   <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
@@ -121,44 +121,56 @@
         <p>以下は共同開発の企画例です。製造方法や原材料に合わせて、試作の可否から相談できます。</p>
         <div class="idea-list">
           <article>
-            <span>01</span>
+            <div class="idea-art"><img src="assets/idea-bread.svg" alt="" width="200" height="160" loading="lazy" /><span>01</span></div>
             <h3>犬用米粉パン</h3>
+            <strong>生地に混ぜる</strong>
             <p>看板の米粉パンを、ひと口サイズの季節限定品に。発酵液を加えたときの生地の水分量や、焼き上がりの香りを確かめます。</p>
           </article>
           <article>
-            <span>02</span>
+            <div class="idea-art"><img src="assets/idea-jerky.svg" alt="" width="200" height="160" loading="lazy" /><span>02</span></div>
             <h3>犬用ジャーキー</h3>
+            <strong>成形前に練り込む</strong>
             <p>地元の肉を使った成形ジャーキーに、わん酵素を練り込む企画です。肉の風味を生かせる配合や、乾燥後の硬さを検討します。</p>
           </article>
           <article>
-            <span>03</span>
+            <div class="idea-art"><img src="assets/idea-food.svg" alt="" width="200" height="160" loading="lazy" /><span>03</span></div>
             <h3>ドッグフード</h3>
+            <strong>小袋で添える</strong>
             <p>いつものフードと、食べる直前にかけるわん酵素の小袋をセットに。フードへの配合と別添えの違いを、使いやすさや包装から比較します。</p>
           </article>
         </div>
       </section>
     <section class="section roles">
       <p class="section-kicker">Collaboration</p>
-      <h2>貴社の看板商品に、発酵素材という新しい特徴を。</h2>
+      <h2>貴社の看板商品に、<br />発酵素材という新しい特徴を。</h2>
       <div class="role-pair">
-        <div><h3>貴社</h3><p>商品の持ち味、製造の工夫、いつもの販売先</p></div>
+        <div>
+          <img src="assets/wankoso-cookie.webp" alt="" width="1536" height="1024" loading="lazy" />
+          <h3>貴社の看板商品</h3>
+          <p>こだわりの製法と、お客様を知る強み</p>
+        </div>
         <span aria-hidden="true">×</span>
-        <div><h3>酵素株式会社</h3><p>わん酵素の提供、配合の検討、商品企画・広報</p></div>
+        <div>
+          <img src="assets/enzyme-fermented-extract.jpg" alt="" width="1200" height="800" loading="lazy" />
+          <h3>酵素株式会社のわん酵素</h3>
+          <p>発酵素材の提供と、配合・企画のご提案</p>
+        </div>
       </div>
-      <div class="idea-list">
+
+      <div class="benefits">
         <article>
           <span>01</span>
-          <h3>定番商品から新しい一品へ</h3>
+          <h3>定番を季節限定の一品に</h3>
           <p>例えば、人気の米粉パンを季節限定のおやつに。今の製法を出発点に、わん酵素を加えても香りや食感を生かせるか、試作で確かめます。</p>
         </article>
         <article>
           <span>02</span>
-          <h3>選んだ素材を伝えやすく</h3>
+          <h3>売り場で伝わる素材の特徴</h3>
           <p>いつもの商品と何が違うのか。実際の配合を確認し、「わん酵素配合」の表記やロゴの使用、売り場での説明を両社で相談します。</p>
         </article>
         <article>
           <span>03</span>
-          <h3>両社のお客様に紹介</h3>
+          <h3>両社のお客様への発信</h3>
           <p>貴社は製法のこだわりを、酵素株式会社は発酵素材を選んだ理由を。両社のSNSやプレスリリースでの紹介は、内容と時期を相談して決めます。</p>
         </article>
       </div>
@@ -225,14 +237,18 @@
     </section>
 
     <section class="oem-cta journey-contact" id="oem-contact">
+      <div class="consult-intro">
+        <p class="section-kicker">Contact</p>
       <h2>貴社のおやつやフードに、<br />わん酵素を加えるには？</h2>
       <p class="oem-contact-copy">商品のイメージが固まっていなくても大丈夫です。<br />費用・最小ロットは要問い合わせです。</p>
+        <img src="assets/pet-oem-lifestyle.webp" loading="lazy" alt="" />
+      </div>
       <form id="partner-form" hidden>
         <fieldset id="contact-fields">
           <legend>ご連絡先とご相談内容</legend>
-          <label>会社名・屋号（必須）<input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
-          <label>お名前（必須）<input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
-          <label>メールアドレス（必須）<input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
+          <label>会社名・屋号<span class="required-mark">必須</span><input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
+          <label>お名前<span class="required-mark">必須</span><input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
+          <label>メールアドレス<span class="required-mark">必須</span><input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
           <label>ご相談内容（任意）<textarea id="note" rows="3" maxlength="350" placeholder="例　自社の米粉パンにわん酵素を加えられますか？"></textarea></label>
           <details>
             <summary>商品や数量などを追加する（任意）</summary>

@@ -33,7 +33,7 @@
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
   <script defer src="footer-nav.js"></script>
-  <link rel="stylesheet" href="journey.css?v=simple1" />
+  <link rel="stylesheet" href="journey.css?v=visual1" />
   <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
@@ -150,15 +150,18 @@
     </article>
 
     <section class="oem-cta journey-contact" id="oem-contact">
-      <p class="oem-eyebrow">LET’S CREATE TOGETHER</p>
+      <div class="consult-intro">
+        <p class="section-kicker">Contact</p>
       <h2>小ロットでの製造を相談する</h2>
       <p class="oem-contact-copy">最小ロット・費用は要問い合わせです。ご希望の仕様に合わせて個別にお見積もりします。<br />販売先・価格帯・希望数量・発売時期は、決まっている範囲でご記入ください。</p>
+        <img src="assets/pet-oem-private-label.webp" loading="lazy" alt="" />
+      </div>
       <form id="partner-form" data-topic="small-lot" hidden>
         <fieldset id="contact-fields">
           <legend>ご連絡先とご相談内容</legend>
-          <label>会社名・屋号（必須）<input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
-          <label>お名前（必須）<input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
-          <label>メールアドレス（必須）<input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
+          <label>会社名・屋号<span class="required-mark">必須</span><input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
+          <label>お名前<span class="required-mark">必須</span><input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
+          <label>メールアドレス<span class="required-mark">必須</span><input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
           <label>ご相談内容（任意）<textarea id="note" rows="3" maxlength="350" placeholder="例　酵素ドリンクを小ロットで試したいです。"></textarea></label>
           <details>
             <summary>商品や数量などを追加する（任意）</summary>
