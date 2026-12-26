@@ -32,16 +32,13 @@
 .examples .routes article:not(:first-child) :is(h3,p) { margin: 0; }
 .oem-page .examples { padding-bottom: 0; }
 .oem-page .methods { padding-bottom: 0; }
-.photo-notes, .partner-story .section:is(.roles,.partner-case) {
+.photo-notes, .partner-story .section.roles {
   display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6vw;
 }
 .photo-notes { margin-top: 2rem; }
 .photo-notes img { display: block; width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
-.photo-notes h3, .partner-story .roles h3, .partner-case h3 { margin: 0 0 .7rem; }
+.photo-notes h3, .partner-story .roles h3 { margin: 0 0 .7rem; }
 .photo-notes p + h3, .partner-story .roles p + h3 { margin-top: 1.7rem; }
-.partner-story .section.partner-case { grid-template-columns: .7fr 1.3fr; align-items: start; padding-block: clamp(3rem,6vw,6rem); }
-.partner-story main .partner-case div:first-child p { font-size: 14px; color: #536c5e; margin-bottom: .8rem; }
-.partner-case p + p { margin-top: .8rem; }
 .partner-story .section.roles { max-width: none; background: #e8ede5; padding-inline: max(6vw,calc((100vw - 1152px)/2)); }
 .partner-product { grid-column: 2; grid-row: 1; }
 .partner-product img { width: 95%; display: block; margin: auto; transform: rotate(-12deg); filter: drop-shadow(0 16px 12px #173b2b24); }
@@ -61,53 +58,36 @@
   .oem-page .studio-controls:not([hidden]) { position: relative; inset: auto; margin: 0 6vw 1.25rem; justify-content: flex-start; gap: 1.5rem; }
   .oem-page .studio-controls button { font-size: 13px; }
   .oem-page .studio-copy a { margin-top: .9rem; }
-  .photo-notes, .partner-story .section:is(.roles,.partner-case), .oem-page main .examples .routes {
+  .photo-notes, .partner-story .section.roles, .oem-page main .examples .routes {
     grid-template-columns: minmax(0,1fr); gap: 1.8rem;
   }
   .partner-product { grid-column: 1; padding-block: 1rem; }
   .partner-product img { max-width: 315px; width: 79%; }
   .photo-notes img, .examples .routes article:first-child img { aspect-ratio: 1.55; }
-  .partner-case h2 br { display: none; }
   .oem-page main .section dt { font-size: 19px; }
   .oem-page main .section h2 { line-height: 1.5; }
   .oem-page .studio .studio-copy p { line-height: 1.8; }
   .oem-page .studio-copy p br { display: none; }
 }
 
-/* One optional choice, one route to the on-page inquiry. */
-.oem-page .project-picker { scroll-margin-top: 64px; padding-block: clamp(42px,5vw,80px); }
-.project-picker h2 { margin-bottom: .65rem; text-wrap: balance; }
-.project-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2vw; margin-top: 2rem; }
-.project-options label { display: block; position: relative; cursor: pointer; scroll-margin-top: 90px; }
-.project-options img { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: cover; }
-.project-options input {
-  position: absolute; right: 12px; top: 12px; width: 25px; height: 25px;
-  appearance: auto; accent-color: #163a30; cursor: pointer; margin: 0;
-  box-shadow: 0 0 0 3px white; background: white; border-radius: 50%;
+/* Product concepts and documented examples are separate reading sections. */
+.partner-story .concept-caption, .food-cases figcaption {
+  position: absolute; right: 0; bottom: 0; z-index: 1; color: #fff;
+  background: #172e25d9; font: 400 12px/1.6 var(--jp); padding: .4rem .85rem;
 }
-.project-options input:checked + img { outline: 3px solid #236346; outline-offset: -3px; }
-.project-options label:focus-within { outline: 2px solid #976224; outline-offset: 5px; }
-.project-options :is(span,strong,small) { display: block; }
-.project-options span { margin-top: 1rem; font-size: 14px; color: #486553; }
-.project-options strong { margin: .35rem 0; font-size: clamp(17px,1.45vw,21px); line-height: 1.55; font-weight: 600; }
-.project-options small { font-size: 16px; color: var(--oem-muted); line-height: 1.8; }
-.oem-page main .project-picker .photo-credit { font-size: 13px; margin-top: 1rem; }
-.project-next { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.8rem; padding-top: 1.5rem; border-top: 1px solid #bcc9bf; }
-.project-next a { flex: none; border-radius: 3rem; padding: 1rem 1.7rem; background: #193c32; color: white; font-weight: 500; }
-.project-next a:hover { background: #345c49; }
-.project-next a span { margin-left: 1.5rem; }
-.oem-page main .section .project-terms { margin-top: .65rem; font-size: 14px; }
-.oem-page .examples { padding-top: 2rem; }
-.partner-story .section.partner-case { padding-bottom: 1rem; }
-@media(max-width: 850px) {
-  .project-options { grid-template-columns: 1fr; gap: 1.2rem; margin-top: 1.4rem; }
-  .project-options label { display: grid; grid-template-columns: 32% 1fr; align-content: center; column-gap: 1rem; }
-  .project-options img { grid-row: 1/4; height: 100%; aspect-ratio: auto; min-height: 110px; max-height: 175px; }
-  .project-options span { margin-top: 0; }
-  .project-options input { left: 9px; top: 9px; width: 19px; height: 19px; }
-  .project-options small { line-height: 1.65; }
-  .project-next { display: grid; }
-  .project-next a { text-align: center; }
+.oem-page .section.food-ideas { display: grid; grid-template-columns: .9fr 1.1fr; gap: 6vw; align-items: start; }
+.food-ideas h2, .food-cases h2 { margin-bottom: 1.4rem; }
+.food-ideas dl, .food-ideas dd, .food-cases figure { margin: 0; }
+.food-ideas dl > div { border-top: 1px solid #b7c4b9; padding: 1.2rem 0; scroll-margin-top: 100px; }
+.food-ideas dd { color: var(--oem-muted); margin-top: .45rem; }
+.oem-page .section.food-cases { padding-top: 0; }
+.food-cases > div { display: grid; grid-template-columns: 1fr 1fr; gap: 3vw; }
+.food-cases figure { position: relative; }
+.food-cases img { display: block; width: 100%; height: auto; aspect-ratio: 1.75; object-fit: cover; }
+.food-cases h3 { margin: 1.35rem 0 .5rem; }
+@media(max-width:850px) {
+  .oem-page .section.food-ideas, .food-cases > div { grid-template-columns: minmax(0,1fr); gap: 1.75rem; }
+  .partner-story .studio-copy { padding-bottom: 2rem; }
+  .partner-story .studio-images { height: auto; aspect-ratio: 1.5; margin-top: 66px; }
+  .food-ideas h2 br { display: none; }
 }
-
-body:not(.menu-open) .quick-inquiry.choosing-project:not([hidden]) { display: none; }
