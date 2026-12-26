@@ -76,3 +76,28 @@
 @media (max-width: 760px) {
   .idea-list { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2rem; }
 }
+
+/* Illustrated concepts are separate from the photographed case study. */
+.ideas .idea-list article { border: 0; padding: 0; }
+.idea-art { position: relative; background: #efe9d9; display: grid; place-items: center; padding: 1.3rem 0; }
+.idea-list article:nth-child(2) .idea-art { background: #f0e2d9; }
+.idea-list article:nth-child(3) .idea-art { background: #e1eae0; }
+.idea-art img { width: 64%; max-width: 240px; height: auto; }
+.idea-art span { position: absolute; top: 1rem; left: 1rem; color: #715631; font: italic 1.35rem Georgia,serif; }
+.ideas .idea-list h3 { margin: 1.35rem 0 .4rem; }
+.ideas strong { font-size: .9rem; font-weight: 600; color: #815c28; margin-bottom: .8rem; }
+.benefits article {
+  display: grid; grid-template-columns: auto 1fr 1.4fr; align-items: center;
+  gap: 3vw; padding: 2rem 0; border-top: 1px solid #284c3838;
+}
+.benefits span { font: italic clamp(2rem,3.4vw,4rem) Georgia,serif; color: #916731; }
+.benefits h3 { font: 500 clamp(1.15rem,1.6vw,1.6rem)/1.65 var(--mincho); }
+@media (max-width: 760px) {
+  .benefits article { grid-template-columns: auto 1fr; gap: .8rem 1rem; padding: 1.5rem 0; }
+  .benefits p { grid-column: 1/-1; }
+  .idea-art img { max-width: 190px; }
+}
+@media (prefers-reduced-motion: no-preference) and (hover:hover) {
+  .idea-art img { transition: transform .5s ease; }
+  .idea-list article:hover img { transform: translateY(-5px) rotate(-3deg); }
+}

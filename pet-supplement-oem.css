@@ -35,3 +35,6 @@
 .pet-form #copy-inquiry { display: block; margin: 12px auto; min-height: 44px; text-decoration: underline; }
 .pet-form output { display: block; line-height: 1.8; }
 .pet-form :focus-visible { outline: 2px solid var(--deep); outline-offset: 3px; }
+.pet-contact .consult-photo { display: block; width: 100%; aspect-ratio: 1.55; object-fit: cover; margin-top: 2rem; border-radius: 0 4rem 0 0; }
+.pet-form label .required-mark { color: #874129; background: #f5e8dc; padding: .13rem .45rem; font-size: 11px; }
+@media(max-width: 960px) { .pet-contact .consult-photo { display: none; } }
