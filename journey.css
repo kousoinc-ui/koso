@@ -1,0 +1,87 @@
+.oem-page .journey-contact [hidden] { display: none; }
+.oem-page .section:is(.methods,.examples,.roles,.questions) h2 {
+  font-size: clamp(24px,3vw,44px);
+  margin-bottom: 1.25rem;
+  text-wrap: balance;
+}
+.oem-page .examples { padding-top: 0; }
+.routes {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 2.5vw;
+  margin-top: 2.5rem;
+}
+.routes article { display: flex; flex-direction: column; align-items: start; min-width: 0; }
+.routes img { width: 100%; height: auto; aspect-ratio: 1.55; object-fit: cover; border-radius: 3px; }
+.routes img.own-product { object-fit: contain; background: #f0ede5; }
+.oem-page .routes article p:first-of-type { margin: 1.25rem 0 .4rem; color: #735324; font-size: .84rem; }
+.oem-page main .routes article h3 { font-size: clamp(21px,1.8vw,28px); margin-bottom: 1rem; }
+.routes dl { width: 100%; margin-bottom: 1rem; font-size: .88rem; }
+.routes dt { font-weight: 600; padding-top: .7rem; border-top: 1px solid #223e3333; }
+.routes dd { margin: .25rem 0 .8rem; }
+.routes a, .journey-link, .role-pair + p + a {
+  display: inline-block;
+  padding: .8rem 0;
+  font-size: .9rem;
+  border-bottom: 1px solid currentColor;
+}
+.routes a:first-of-type { margin-top: auto; }
+.routes a[data-route] { border: none; font-weight: 700; }
+.journey-link { margin-top: 1.5rem; }
+.routes a:hover, .journey-link:hover { color: var(--accent); }
+.oem-strengths .journey-link:hover { color: white; }
+.oem-page .roles { padding-bottom: 3rem; }
+.partner-story .roles { padding-bottom: 5rem; }
+.role-pair {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  text-align: center;
+  background: #efede3;
+  padding: clamp(22px,4vw,56px);
+  margin: 2rem 0;
+  gap: 1.5rem;
+}
+.role-pair h3 { font: 500 1.5rem/1.6 var(--mincho); margin-bottom: .5rem; }
+.role-pair span { color: var(--accent); font-size: 2rem; }
+.oem-page .questions { max-width: 1050px; }
+.questions details { border-bottom: 1px solid #223e3340; }
+.questions summary { cursor: pointer; padding: 1.3rem 0; display: flex; justify-content: space-between; gap: 1rem; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary::after { content: '+'; }
+.questions details[open] summary::after { content: '−'; }
+.questions details p { padding: 0 1rem 1.5rem 0; }
+#partner-form { max-width: 620px; margin: 2rem auto; text-align: left; font-size: .9rem; }
+#partner-form fieldset { border: 0; min-width: 0; padding: 0; margin: 2rem 0; scroll-margin-top: 110px; }
+#partner-form legend { font-size: 1.15rem; line-height: 1.6; scroll-margin-top: 110px; }
+#partner-form label, #partner-form output { display: block; margin-top: 1rem; }
+#partner-form :is(input,select,textarea) {
+  box-sizing: border-box; width: 100%; display: block; margin-top: .4rem; padding: .85rem;
+  font-family: inherit; font-size: 16px; line-height: 1.6;
+  background: #faf9f4; color: #193c32; border: none; border-radius: 4px;
+}
+#partner-form p, #partner-form output { color: #e3eee7; font-size: .84rem; margin-block: 1rem; }
+#partner-form button { padding: .85rem 1.1rem; border-radius: 2rem; border: 1px solid #c4d7ca; margin: 1rem .6rem .4rem 0; color:white; }
+#partner-form button:is([type=submit],#next-step) { background: white; color: #193c32; }
+#partner-form :focus-visible { outline: 3px solid #f4d88f; outline-offset: 3px; }
+#direct-inquiry { color: white; text-decoration: underline; text-underline-offset: .25em; overflow-wrap: anywhere; font-size: .9rem; }
+.oem-page .journey-contact { padding-inline: 6vw; }
+@media(max-width: 850px) {
+  .routes, .role-pair { grid-template-columns: 1fr; gap: 1rem; }
+  .routes article + article { margin-top: 1.5rem; }
+  .routes dl { display: grid; grid-template-columns: 6rem 1fr; }
+  .routes dd { border-top: 1px solid #223e3333; margin: 0; padding-block: .7rem; }
+  .routes img { max-height: 300px; }
+  #partner-form button { width: 100%; margin-inline: 0; }
+}
+#partner-form #manual-copy[hidden] { display: none; }
+#partner-form :is(input,select,textarea), .routes article { scroll-margin-top: 110px; }
+.route-jump { display: none; }
+@media(max-width: 850px) {
+  .route-jump { display: grid; margin-top: 1.25rem; }
+  .route-jump a { padding: .8rem 0; border-bottom: 1px solid #223e3340; font-size: .9rem; }
+}
+.journey-link + .journey-link { margin-left: 1rem; }
+@media (max-width: 760px) {
+  .journey-link + .journey-link { margin-left: 0; display: block; width: fit-content; }
+}

@@ -64,7 +64,7 @@
 
 .partner-story .ideas { padding-bottom: 0; }
 .partner-story .ideas h2 { font-size: clamp(23px,3.2vw,46px); margin-bottom: 1rem; }
-.idea-list, .partner-pitch { display: grid; gap: 3vw; margin-top: 3rem; }
+.idea-list { display: grid; gap: 3vw; margin-top: 3rem; }
 .idea-list { grid-template-columns: repeat(3,1fr); }
 .idea-list article { display: flex; flex-direction: column; border-top: 1px solid #9aab9f; padding-top: 1rem; }
 .idea-list span { font: 2rem Georgia,serif; color: var(--accent); }
@@ -72,21 +72,7 @@
 .idea-list p { flex: 1; }
 .idea-list a { align-self: flex-start; padding-block: .75rem; margin-top: 1rem; border-bottom: 1px solid; font-size: .9rem; }
 .idea-list a:hover { color: var(--accent); }
-.partner-pitch { grid-template-columns: 1fr 1.8fr; align-items: center; background: #efede3; padding: clamp(22px,4vw,54px); }
-.partner-pitch h3 { font: 500 clamp(21px,2vw,32px)/1.65 var(--mincho); }
 .partner-story #oem-contact [hidden] { display: none; }
-#partner-form { max-width: 620px; margin: 2rem auto; text-align: left; font-size: .9rem; }
-#partner-form label, #partner-form output { display: block; margin-top: 1rem; }
-#partner-form :is(input,select,textarea) {
-  width: 100%; display: block; margin-top: .4rem; padding: .85rem;
-  font-family: inherit; font-size: 16px; line-height: 1.6;
-  background: #faf9f4; color: #193c32; border: none; border-radius: 4px;
-}
-#partner-form p, #partner-form output { color: #e3eee7; font-size: .84rem; margin-block: 1rem; }
-#partner-form button { padding: .85rem 1.1rem; border-radius: 2rem; border: 1px solid #c4d7ca; margin: .4rem .6rem .4rem 0; }
-#partner-form button[type=submit] { background: white; color: #193c32; }
-#partner-form :focus-visible { outline: 3px solid #f4d88f; outline-offset: 3px; }
 @media (max-width: 760px) {
-  .idea-list, .partner-pitch { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2rem; }
-  #partner-form button { width: 100%; margin-inline: 0; }
+  .idea-list { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 2rem; }
 }
