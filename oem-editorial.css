@@ -1,0 +1,86 @@
+/* OEM overview and partnership only. */
+.oem-page .studio { background: #15392f; min-height: clamp(640px,86svh,960px); padding: 128px 5vw 104px; }
+.oem-page .studio-images { inset: 0 0 0 auto; width: 53%; overflow: hidden; }
+.oem-page .studio-images::after { background: none; }
+.partner-story .studio-images img:first-child { width: 100%; height: 100%; object-position: center; }
+.oem-page .studio-copy { max-width: 40vw; text-shadow: none; }
+.oem-page .studio h1 {
+  font: 700 clamp(36px,4.1vw,64px)/1.45 var(--serif);
+  letter-spacing: .015em; margin: 0 0 1.5rem;
+}
+.oem-page .studio .studio-copy p { font: 400 16px/1.95 var(--jp); letter-spacing: .02em; text-shadow: none; max-width: 30em; text-wrap: pretty; }
+.oem-page .studio-controls:not([hidden]) { inset: auto auto 4% 5vw; gap: 2vw; }
+.oem-page .studio-controls button { min-height: 44px; }
+.oem-page .studio-controls span { display: none; }
+.oem-page main section :is(h2,h3), .oem-page main section article h3, .oem-page #partner-form legend {
+  font-family: var(--jp); font-weight: 600; letter-spacing: .01em; line-height: 1.55; text-wrap: pretty;
+}
+.oem-page main section.section h2, .oem-page main .consult-intro h2 { font-size: clamp(24px,2.65vw,36px); }
+.oem-page main .section :is(h3,dt), .oem-page main .section article h3 { font-size: clamp(18px,1.6vw,22px); }
+.oem-page main .section :is(p,dd,summary), .oem-page .consult-intro .oem-contact-copy { font-size: 16px; line-height: 1.9; }
+.oem-page main .section :is(dt,h3) { font-weight: 600; line-height: 1.6; }
+.oem-page .section .flow-num { font: 600 1rem/1.9 var(--en); color: #506b5e; }
+.oem-page .consult-intro img { border-radius: 0; }
+.oem-page .section :is(.routes,.feature-grid,.oem-cat-grid) article { box-shadow: none; }
+.oem-page main .examples .routes { grid-template-columns: 1.15fr 1fr; gap: 2.5rem 5vw; }
+.examples .routes article:first-child { grid-row: span 2; }
+.examples .routes article:first-child img { aspect-ratio: 1.24; }
+.examples .routes article:not(:first-child) { display: grid; grid-template-columns: 30% 1fr; gap: .5rem 1.5rem; align-content: center; }
+.examples .routes article:not(:first-child) img { grid-row: span 3; aspect-ratio: .8; }
+.examples .routes article:last-child { border-top: 1px solid #c6cec6; padding-top: 2rem; }
+.oem-page main .examples .routes article p:first-of-type { color: #526859; font: 500 .85rem/1.7 var(--jp); }
+.examples .routes article:not(:first-child) :is(h3,p) { margin: 0; }
+.oem-page .examples { padding-bottom: 0; }
+.method-list { margin: 2.5rem 0 1.5rem; border-bottom: 1px solid #b2c1b8; }
+.method-list div { display: grid; grid-template-columns: 1fr 1.65fr 2.2fr; align-items: baseline; gap: 2vw; padding: 2rem 0; border-top: 1px solid #b2c1b8; scroll-margin-top: 100px; }
+.method-list dd, .ideas dd { margin: 0; color: var(--oem-muted); }
+.method-list dd:first-of-type { font-weight: 600; color: var(--oem-deep); }
+.oem-page .methods { padding-bottom: 0; }
+.photo-notes, .partner-story .section:is(.ideas,.roles,.partner-case) {
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6vw;
+}
+.photo-notes { margin-top: 2rem; }
+.photo-notes img, .idea-picture img { display: block; width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
+.photo-notes h3, .partner-story .roles h3, .partner-case h3 { margin: 0 0 .7rem; }
+.photo-notes p + h3, .partner-story .roles p + h3 { margin-top: 1.7rem; }
+.partner-story .section.partner-case { grid-template-columns: .7fr 1.3fr; align-items: start; padding-block: clamp(3rem,6vw,6rem); }
+.partner-story main .partner-case div:first-child p { font-size: 14px; color: #536c5e; margin-bottom: .8rem; }
+.partner-case p + p { margin-top: .8rem; }
+.partner-story .ideas h2 { margin-bottom: 1rem; }
+.partner-story .section.ideas { border-top: 1px solid #bcc9bf; padding-bottom: clamp(3rem,6vw,6rem); }
+.idea-picture img { aspect-ratio: .98; }
+.ideas dl { margin: 1.6rem 0 0; }
+.ideas dl div { padding: 1.25rem 0; border-top: 1px solid #bdcac2; }
+.ideas dt { margin-bottom: .4rem; }
+.partner-story .section.roles { max-width: none; background: #e8ede5; padding-inline: max(6vw,calc((100vw - 1152px)/2)); }
+.partner-product { grid-column: 2; grid-row: 1; }
+.partner-product img { width: 95%; display: block; margin: auto; transform: rotate(-12deg); filter: drop-shadow(0 16px 12px #173b2b24); }
+@media (max-width: 1000px) {
+  .oem-page main .examples .routes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .examples .routes article:first-child { grid-column: 1/-1; grid-row: auto; }
+  .examples .routes article:first-child img { aspect-ratio: 2; }
+  .examples .routes article:not(:first-child) { display: flex; border: none; padding: 0; margin: 0; }
+  .examples .routes article:not(:first-child) img { aspect-ratio: 1.7; }
+}
+@media (max-width: 850px) {
+  .oem-page .studio { display: flex; flex-direction: column; align-items: stretch; padding: 0; min-height: 0; }
+  .oem-page .studio-images { position: relative; width: 100%; height: clamp(280px,45svh,470px); z-index: 0; }
+  .oem-page .studio-images img:first-child { inset: 0; height: 100%; width: 100%; }
+  .oem-page .studio-copy { position: relative; background: #15392f; max-width: none; padding: 2rem 6vw 1rem; }
+  .oem-page .studio h1 { font-size: clamp(26px,8vw,42px); margin-bottom: 1rem; }
+  .oem-page .studio-controls:not([hidden]) { position: relative; inset: auto; margin: 0 6vw 1.25rem; justify-content: flex-start; gap: 1.5rem; }
+  .oem-page .studio-controls button { font-size: 13px; }
+  .oem-page .studio-copy a { margin-top: .9rem; }
+  .photo-notes, .partner-story .section:is(.ideas,.roles,.partner-case), .oem-page main .examples .routes {
+    grid-template-columns: minmax(0,1fr); gap: 1.8rem;
+  }
+  .partner-product { grid-column: 1; padding-block: 1rem; }
+  .partner-product img { max-width: 315px; width: 79%; }
+  .idea-picture img, .photo-notes img, .examples .routes article:first-child img { aspect-ratio: 1.55; }
+  .partner-case h2 br { display: none; }
+  .method-list div { grid-template-columns: 1fr; gap: .5rem; padding: 1.4rem 0; }
+  .oem-page main .section dt { font-size: 19px; }
+  .oem-page main .section h2 { line-height: 1.5; }
+  .oem-page .studio .studio-copy p { line-height: 1.8; }
+  .oem-page .studio-copy p br { display: none; }
+}
