@@ -33,6 +33,8 @@
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
   <script defer src="footer-nav.js"></script>
+  <link rel="stylesheet" href="journey.css?v=simple1" />
+  <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
 <body class="sub-page oem-page">
@@ -147,15 +149,46 @@
       </section>
     </article>
 
-    <section class="oem-cta" id="oem-contact">
+    <section class="oem-cta journey-contact" id="oem-contact">
       <p class="oem-eyebrow">LET’S CREATE TOGETHER</p>
       <h2>小ロットでの製造を相談する</h2>
       <p class="oem-contact-copy">最小ロット・費用は要問い合わせです。ご希望の仕様に合わせて個別にお見積もりします。<br />販売先・価格帯・希望数量・発売時期は、決まっている範囲でご記入ください。</p>
-      <a class="contact-mail" data-oem-email aria-label="OEMの相談メールを作成（nojiri@kouso-inc.com）"
-        href="mailto:nojiri@kouso-inc.com?subject=OEM%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E5%95%86%E5%93%81%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%EF%BC%88%E4%BA%BA%E5%90%91%E3%81%91%E3%83%BB%E3%83%9A%E3%83%83%E3%83%88%E5%90%91%E3%81%91%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0D%0A%E6%83%B3%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E3%83%BB%E8%B2%A9%E5%A3%B2%E5%85%88%EF%BC%9A%0D%0A%E5%B8%8C%E6%9C%9B%E4%BE%A1%E6%A0%BC%E5%B8%AF%E3%83%BB%E6%95%B0%E9%87%8F%EF%BC%9A%0D%0A%E7%99%BA%E5%A3%B2%E5%B8%8C%E6%9C%9B%E6%99%82%E6%9C%9F%EF%BC%9A%0D%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0D%0A%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A">
-        nojiri@kouso-inc.com
-        <i aria-hidden="true"></i>
-      </a>
+      <form id="partner-form" data-topic="small-lot" hidden>
+        <fieldset id="contact-fields">
+          <legend>ご連絡先とご相談内容</legend>
+          <label>会社名・屋号（必須）<input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
+          <label>お名前（必須）<input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
+          <label>メールアドレス（必須）<input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
+          <label>ご相談内容（任意）<textarea id="note" rows="3" maxlength="350" placeholder="例　酵素ドリンクを小ロットで試したいです。"></textarea></label>
+          <details>
+            <summary>商品や数量などを追加する（任意）</summary>
+            <label>ご相談の目的
+              <select id="route">
+                <option value="unknown">未定・相談して決めたい</option>
+                <option value="ingredient">わん酵素を既存商品に配合</option>
+                <option value="pb">PB｜既存処方を活用</option>
+                <option value="custom">OEM｜独自の処方を開発</option>
+                <option value="partner">共同開発・共同販促</option>
+              </select>
+            </label>
+            <label>希望商品（任意）
+              <input id="product" maxlength="60" placeholder="例　個包装の酵素ドリンク" />
+            </label>
+            <label>ホームページ・Instagram（任意）<input id="site" maxlength="160" placeholder="URL または @アカウント名" /></label>
+            <label>希望数量（任意）<input id="inquiry-quantity" maxlength="50" placeholder="例　初回は小ロットで検討中" /></label>
+          </details>
+          <p>入力内容は相談への対応に利用し、受付サービスのFormspreeにも保存されます。<a href="privacy.html" target="_blank" rel="noopener"><u>個人情報の取り扱い</u></a>をご確認のうえ送信してください。</p>
+          <button type="submit">相談内容を送信する →</button>
+          <button type="button" id="copy-inquiry">相談文をコピー</button>
+          <output id="copy-status" aria-live="polite"></output>
+          <textarea id="manual-copy" aria-label="手動コピー用の相談文" readonly hidden></textarea>
+        </fieldset>
+      </form>
+      <div id="received" tabindex="-1" role="status" hidden>
+        <h3>ご相談を受け付けました。</h3>
+        <p>ご入力のメールアドレス宛てに担当者からご連絡します。</p>
+      </div>
+      <a id="direct-inquiry" href="mailto:nojiri@kouso-inc.com">メールで直接相談する　nojiri@kouso-inc.com</a>
     </section>
   </main>
 
@@ -198,7 +231,7 @@
           <summary>企業情報</summary>
           <a href="company.html">会社概要</a>
           <a href="news.html">お知らせ</a>
-          <a href="index.html#contact">お問い合わせ</a>
+          <a href="#oem-contact">お問い合わせ</a>
         </details>
       </nav>
     </div>
