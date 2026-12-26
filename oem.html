@@ -35,6 +35,8 @@
   <script defer src="footer-nav.js"></script>
   <link rel="stylesheet" href="oem-service.css" />
   <script defer src="oem-service.js"></script>
+  <link rel="stylesheet" href="journey.css" />
+  <script defer src="partner-inquiry.js?v=journey"></script>
 </head>
 
 <body class="sub-page oem-page">
@@ -49,7 +51,7 @@
       <a href="index.html#knowledge">研究・技術</a>
       <a href="company.html">企業情報</a>
     </nav>
-    <a class="gh-cta" href="index.html#contact">お問い合わせ</a>
+    <a class="gh-cta" href="#oem-contact">お問い合わせ</a>
     <button class="gh-burger" id="ghBurger" aria-label="メニューを開く" aria-expanded="false" aria-controls="ghMenu">
       <span></span><span></span>
     </button>
@@ -65,7 +67,7 @@
       <a href="index.html#knowledge"><span>06</span>研究・技術</a>
       <a href="company.html"><span>07</span>企業情報</a>
       <a href="news.html"><span>08</span>お知らせ</a>
-      <a href="index.html#contact"><span>09</span>お問い合わせ</a>
+      <a href="#oem-contact"><span>09</span>お問い合わせ</a>
     </nav>
     <p class="gh-menu-note">Enabling the power that already exists.</p>
   </div>
@@ -79,9 +81,9 @@
       </div>
       <div class="studio-copy">
         <p>OEM <span>/</span> PRODUCT DEVELOPMENT</p>
-        <h1 id="oem-title">発酵の技術で、<br />あなたのブランドを<br />かたちに。</h1>
+        <h1 id="oem-title">あなたのブランドに、<br />発酵という選択肢を。</h1>
         <p>人とペットのための酵素ドリンクOEM。<br />素材選びから試作、製造・包装まで。</p>
-        <a href="#oem-contact">商品開発を相談する <span aria-hidden="true">↘</span></a>
+        <a href="#oem-case">商品開発の事例を見る <span aria-hidden="true">↘</span></a>
       </div>
       <div class="studio-controls" role="group" aria-label="工程の写真を選択" hidden>
         <button aria-pressed="true"><span>01</span> 製造</button>
@@ -90,32 +92,76 @@
       </div>
     </section>
     <nav class="oem-index" aria-label="OEMページ内ナビゲーション">
-      <a href="#oem-strengths"><span>01</span>私たちの強み <b aria-hidden="true">↓</b></a>
-      <a href="#oem-process"><span>02</span>開発の流れ <b aria-hidden="true">↓</b></a>
-      <a href="#oem-categories"><span>03</span>対応カテゴリ <b aria-hidden="true">↓</b></a>
-      <a href="#oem-case"><span>04</span>共同開発事例 <b aria-hidden="true">↓</b></a>
+      <a href="#methods"><span>01</span>開発方法を比較</a>
+      <a href="#oem-case"><span>02</span>商品事例</a>
+      <a href="#faq"><span>03</span>費用・条件</a>
+      <a href="#oem-contact"><span>04</span>相談する</a>
     </nav>
-
-    <section class="section oem-intro">
-      <figure class="extract-photo">
-        <img src="assets/enzyme-fermented-extract.jpg" alt="容器からゆっくりと流れ落ちる発酵エキス" loading="lazy" />
-      </figure>
-      <div>
-        <p class="section-kicker">Service</p>
-        <h2>誰に、どんな場面で<br />飲んでほしいですか。</h2>
-        <p>朝の食卓で楽しむ一杯。愛犬のいつもの食事に添える一包。飲む人や使う場面によって、味わいも、一回分の量も、使いやすい容器も変わります。</p>
-        <p>酵素株式会社では、10年熟成の発酵種菌をはじめとする発酵素材を活用しています。商品のイメージを伺い、素材の組み合わせや配合を検討し、試作を重ねて仕上げます。</p>
+    <section class="section methods" id="methods">
+      <p class="section-kicker">Three approaches</p>
+      <h2>どんな商品をつくりたいですか？</h2>
+      <p>今ある商品を生かすか、新たに自社商品をつくるか。出発点に合わせて、3つの進め方を比較できます。</p>
+      <nav class="route-jump" aria-label="目的から開発方法を選ぶ">
+        <a href="#choose-partner">看板商品を生かす ↓</a>
+        <a href="#choose-pb">自社ブランドを始める ↓</a>
+        <a href="#choose-custom">独自に配合する ↓</a>
+      </nav>
+      <div class="routes">
+        <article id="choose-partner">
+          <img src="assets/wankoso-cookie.webp" alt="" loading="lazy" width="1536" height="1024" />
+          <p>看板商品に新しい特徴を加えたい</p><h3>共同開発</h3>
+          <dl><dt>ブランド</dt><dd>貴社とわん酵素の併記を相談</dd><dt>商品設計</dt><dd>既存商品に発酵素材を組み合わせる</dd><dt>販促</dt><dd>両社での発信を相談</dd><dt>費用</dt><dd>要問い合わせ</dd></dl>
+          <a href="wankoso-partners.html" data-method="partner">共同開発の詳細を見る →</a>
+          <a href="#oem-contact" data-route="partner">共同開発を相談する ↓</a>
+        </article>
+        <article id="choose-pb">
+          <img src="assets/pet-oem-private-label.webp" alt="" loading="lazy" width="1536" height="1024" />
+          <p>自社ブランドを小さく始めたい</p><h3>PB</h3>
+          <dl><dt>ブランド</dt><dd>貴社ブランド</dd><dt>商品設計</dt><dd>既存の処方を活用し、包装を検討</dd><dt>販促</dt><dd>個別相談</dd><dt>費用</dt><dd>要問い合わせ</dd></dl>
+          <a href="pet-supplement-oem.html#pet-plan" data-method="pb">PBの詳細を見る →</a>
+          <a href="#oem-contact" data-route="pb">PBを相談する ↓</a>
+        </article>
+        <article id="choose-custom">
+          <img src="assets/pet-oem-ingredients.webp" alt="" loading="lazy" width="1536" height="1024" />
+          <p>素材や配合から独自に設計したい</p><h3>オリジナルOEM</h3>
+          <dl><dt>ブランド</dt><dd>貴社ブランド</dd><dt>商品設計</dt><dd>用途に合わせて素材選定・試作から進める</dd><dt>販促</dt><dd>個別相談</dd><dt>費用</dt><dd>要問い合わせ</dd></dl>
+          <a href="fermented-ingredients-oem.html" data-method="custom">オリジナルOEMの詳細を見る →</a>
+          <a href="#oem-contact" data-route="custom">オリジナルOEMを相談する ↓</a>
+        </article>
       </div>
+      <a class="journey-link" href="#oem-contact" data-route="unknown">開発方法が決まっていない方はこちら ↓</a>
     </section>
-
-    <section class="section oem-pet-entry" aria-labelledby="oem-pet-entry-title">
-      <div><p class="section-kicker">Pet Supplement OEM / PB</p><h2 id="oem-pet-entry-title">犬用・ペットサプリOEMを<br />ご検討の方へ。</h2><p>発酵素材を活用した犬用健康食品・サプリメントの商品づくり。小ロットでのPBから、配合を検討する共同開発まで、対応商品・相談方法・開発事例を専用ページでご案内しています。</p><a class="oem-button" href="pet-supplement-oem.html">犬用・ペットサプリOEMの詳細を見る <span aria-hidden="true">↗</span></a></div><img src="assets/wankoso-total-pouch-hi.png" alt="犬用発酵ドリンク わん酵素の開発例" loading="lazy" width="800" height="1000" />
+    <section class="section examples" id="oem-case">
+      <p class="section-kicker">Case studies</p>
+      <h2>どんな商品が生まれたか</h2>
+      <div class="routes">
+        <article>
+          <img src="assets/wankoso-cookie.webp" width="1536" height="1024" loading="lazy" alt="きな粉味と紫芋味の米粉クッキー" />
+          <p>Le Ponta × 酵素株式会社</p><h3>米粉クッキー</h3>
+          <p>手から渡せるおやつに発酵素材を。Le Pontaの米粉菓子づくりの技術と、当社のわん酵素を組み合わせました。</p>
+          <a data-case="cookie" href="oem-cases.html#cookie">米粉クッキーの開発事例 →</a>
+        </article>
+        <article>
+          <img src="assets/enzyme-fermented-extract.jpg" alt="発酵エキスのイメージ" loading="lazy" />
+          <p>Natural18dog's × 酵素株式会社</p><h3>犬用ドリンク「OMG」</h3>
+          <p>毎日のフードに添えられる形を目指し、Natural18dog'sの食育の知見と当社のわん酵素をもとに、配合素材を共同で検討しました。</p>
+          <a data-case="omg" href="oem-cases.html#omg">OMGの開発事例 →</a>
+        </article>
+        <article>
+          <img class="own-product" src="assets/hagumi-bottle-zakuro.png" alt="はぐみ酵素のボトル" loading="lazy" />
+          <p>酵素株式会社の自社開発</p><h3>わん酵素・はぐみ酵素</h3>
+          <p>犬の食事に添える一包と、人が楽しむ一杯。それぞれの使い方に合わせて、容器や飲み方を設計しました。</p>
+          <a data-case="wan" href="wankoso.html">わん酵素を見る →</a>
+          <a data-case="hagumi" href="hagumi.html">はぐみ酵素を見る →</a>
+        </article>
+      </div>
+      <a class="journey-link" href="pet-supplement-oem.html">犬用サプリの仕様・製造条件を見る →</a>
+      <a class="journey-link" href="pet-supplement-oem.html#pet-case">犬用サプリの開発事例 →</a>
     </section>
-
     <section class="section oem-strengths" id="oem-strengths">
       <div class="section-head">
         <p class="section-kicker">Strengths</p>
-        <h2>OEMサポートの特徴</h2>
+        <h2>酵素株式会社の開発体制</h2>
       </div>
       <div class="feature-grid">
         <article>
@@ -144,63 +190,47 @@
           </p>
         </article>
       </div>
+      <a class="journey-link" href="research/canine-fermentation-metabolites/">犬と発酵に関する研究を読む →</a>
     </section>
 
+    <section class="section roles">
+      <p class="section-kicker">Collaboration</p>
+      <h2>一緒につくり、両社のお客様に届ける。</h2>
+      <div class="role-pair">
+        <div><h3>貴社</h3><p>商品の持ち味、製造の工夫、いつもの販売先</p></div>
+        <span aria-hidden="true">×</span>
+        <div><h3>酵素株式会社</h3><p>わん酵素の提供、配合の検討、商品企画・広報</p></div>
+      </div>
+      <p>例えば、貴社からは製法のこだわりを、当社からは発酵素材を選んだ理由を紹介します。「わん酵素配合」の表記は実際の配合を確認した上で、ロゴの使用やSNS・プレスリリースでの共同告知とあわせて個別に相談します。</p>
+      <a class="journey-link" href="wankoso-partners.html#ideas">共同開発の企画例を見る →</a>
+    </section>
     <section class="section oem-process" id="oem-process">
       <div class="section-head">
         <p class="section-kicker">Process</p>
         <h2>開発の流れ</h2>
         <p class="section-lead">
-          ご相談から商品化まで、5つのステップで進めます。各段階で丁寧に確認しながら、
-          無理のないスケジュールで伴走します。
+          企画のご相談から発売後まで、7つの段階でご紹介します。
         </p>
         <div class="process-film" aria-hidden="true">
           <img class="current" src="assets/mtg.webp" loading="lazy" alt="" />
           <img src="assets/pet-oem-ingredients.webp" loading="lazy" alt="" />
           <img src="assets/enzyme-fermented-extract.jpg" loading="lazy" alt="" />
-          <img src="assets/wankoso-fermentation.jpg" loading="lazy" alt="" />
           <img src="assets/pet-oem-private-label.webp" loading="lazy" alt="" />
+          <img src="assets/wankoso-fermentation.jpg" loading="lazy" alt="" />
+          <img src="assets/wankoso-cookie.webp" loading="lazy" alt="" />
+          <img src="assets/media.webp" loading="lazy" alt="" />
         </div>
       </div>
       <div class="flow-steps">
-        <article>
-          <span class="flow-num">01</span>
-          <div>
-            <h3>ご相談・ヒアリング</h3>
-            <p>ブランドの想い、ターゲット、想定する価格帯や販路などをお聞かせください。まずは方向性をご一緒に整理します。</p>
-          </div>
-        </article>
-        <article>
-          <span class="flow-num">02</span>
-          <div>
-            <h3>企画・処方設計</h3>
-            <p>コンセプトに沿って、素材構成と処方を設計。発酵素材の特性や栄養学的な視点を踏まえてご提案します。</p>
-          </div>
-        </article>
-        <article>
-          <span class="flow-num">03</span>
-          <div>
-            <h3>試作・サンプル確認</h3>
-            <p>試作品を作成し、風味・形状・仕様をご確認いただきます。フィードバックをもとに調整を重ねます。</p>
-          </div>
-        </article>
-        <article>
-          <span class="flow-num">04</span>
-          <div>
-            <h3>製造に向けた調整</h3>
-            <p>仕様の確定後、製造に向けて必要な調整をサポートします。品質やロット、納期についても事前に確認します。</p>
-          </div>
-        </article>
-        <article>
-          <span class="flow-num">05</span>
-          <div>
-            <h3>納品・その後の伴走</h3>
-            <p>納品後も、リニューアルや次の商品開発など、ブランドの成長に合わせて継続的にご相談いただけます。</p>
-          </div>
-        </article>
+        <article><span class="flow-num">01</span><div><h3>お問い合わせ</h3><p>開発方法が未定でも、つくりたい商品やお悩みをお知らせください。</p></div></article>
+        <article><span class="flow-num">02</span><div><h3>ヒアリング</h3><p>対象となるお客様、販売先、希望数量や発売時期を伺います。</p></div></article>
+        <article><span class="flow-num">03</span><div><h3>商品企画・ご提案</h3><p>共同開発、PB、独自処方の中から、目的に合った進め方や素材をご提案します。</p></div></article>
+        <article><span class="flow-num">04</span><div><h3>サンプル・試作</h3><p>試作品の風味や使いやすさを確かめ、必要に応じて配合を調整します。</p></div></article>
+        <article><span class="flow-num">05</span><div><h3>仕様・取引条件の確認</h3><p>包装、表示、製造数量、費用、納期、担当範囲を双方で確認します。</p></div></article>
+        <article><span class="flow-num">06</span><div><h3>商品化・販売開始</h3><p>製造・納品に向けて調整し、共同開発では発売時の告知方法も相談します。</p></div></article>
+        <article><span class="flow-num">07</span><div><h3>発売後の連携</h3><p>お客様の声をもとに、追加生産や改良、次の商品企画をご相談いただけます。</p></div></article>
       </div>
     </section>
-
     <section class="section oem-categories" id="oem-categories">
       <div class="section-head">
         <p class="section-kicker">Categories</p>
@@ -219,29 +249,6 @@
         </article>
       </div>
     </section>
-
-    <section class="section oem-case" id="oem-case">
-      <div class="section-head">
-        <p class="section-kicker">Case Study</p>
-        <h2>共同開発事例</h2>
-      </div>
-      <article class="oem-case-card">
-        <div>
-          <span>Natural18dog's × 酵素株式会社</span>
-          <h3>犬用発酵ウェルネスドリンク「OMG」を共同開発</h3>
-          <p>
-            自社ブランド「わん酵素」をベースに、Natural18dog'sが持つ愛犬の食育・栄養に関する知見を掛け合わせ、
-            配合素材や形状、毎日の食事への取り入れやすさまで共同で設計しました。
-          </p>
-        </div>
-        <a href="oem-cases.html">
-          ドリンクと米粉クッキーの事例を見る
-          <i aria-hidden="true"></i>
-        </a>
-      </article>
-    </section>
-
-    <p class="section oem-case-pet-link"><a href="wankoso-partners.html">「わん酵素配合」の共同開発を相談する ↗</a>　<a href="pet-supplement-oem.html#pet-case">犬用サプリOEMの開発事例・ご相談はこちら ↗</a>　<a href="pet-supplement-oem.html#pet-faq">費用・包装・OEMとPBの違いに関する質問 ↗</a></p>
 
     <section class="section oem-categories" id="oem-planning" aria-labelledby="planning-title">
       <div class="section-head">
@@ -262,15 +269,53 @@
       <a class="oem-button" href="oem-small-lot.html">小ロットの数量・容器・試作の決め方を見る <span aria-hidden="true">→</span></a>
     </section>
 
-    <section class="oem-cta" id="oem-contact">
-      <p class="oem-eyebrow">LET’S CREATE TOGETHER</p>
-      <h2>まだアイデアの段階でも。<br />まずは、お話ししませんか。</h2>
-      <p class="oem-contact-copy">OEM費用は要問い合わせです。ご希望の仕様に合わせて個別にお見積もりします。<br />販売先・価格帯・希望数量・発売時期は、決まっている範囲でご記入ください。</p>
-      <a class="contact-mail" data-oem-email aria-label="OEMの相談メールを作成（nojiri@kouso-inc.com）"
-        href="mailto:nojiri@kouso-inc.com?subject=OEM%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E5%95%86%E5%93%81%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%EF%BC%88%E4%BA%BA%E5%90%91%E3%81%91%E3%83%BB%E3%83%9A%E3%83%83%E3%83%88%E5%90%91%E3%81%91%E3%81%AA%E3%81%A9%EF%BC%89%EF%BC%9A%0D%0A%E6%83%B3%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%8A%E5%AE%A2%E6%A7%98%E3%83%BB%E8%B2%A9%E5%A3%B2%E5%85%88%EF%BC%9A%0D%0A%E5%B8%8C%E6%9C%9B%E4%BE%A1%E6%A0%BC%E5%B8%AF%E3%83%BB%E6%95%B0%E9%87%8F%EF%BC%9A%0D%0A%E7%99%BA%E5%A3%B2%E5%B8%8C%E6%9C%9B%E6%99%82%E6%9C%9F%EF%BC%9A%0D%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A%0D%0A%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A">
-        nojiri@kouso-inc.com
-        <i aria-hidden="true"></i>
-      </a>
+    <section class="section questions" id="faq">
+      <p class="section-kicker">FAQ</p>
+      <h2>ご相談の前に</h2>
+      <details><summary>費用と最低ロットはどのくらいですか？</summary><p>費用・最小ロットは要問い合わせです。商品形態、配合、包装、希望数量により異なります。未定の項目は空欄のままで構いません。<a href="pet-supplement-oem.html#pet-faq"><u>犬用サプリの製造条件とFAQ</u></a></p></details>
+      <details><summary>アイデアだけでも相談できますか？</summary><p>はい。誰に、どんな場面で使ってほしい商品かをお聞かせください。処方や予算が決まっていなくてもご相談いただけます。</p></details>
+      <details><summary>商品化までどのくらいかかりますか？</summary><p>試作の回数や資材の手配、製造スケジュールにより異なります。発売希望日がある場合は、ご相談内容にご記入ください。<a href="#oem-process"><u>開発の7段階を確認する</u></a></p></details>
+      <details><summary>既存商品や自社工場での製造も相談できますか？</summary><p>現在の原材料、加熱・乾燥工程、製造場所をお知らせください。液体のわん酵素を加えられるか、製造条件を確認して個別に検討します。</p></details>
+      <details><summary>試作だけを依頼できますか？</summary><p>試作のみの対応可否や条件は個別に確認します。まず試したいことと、現在の試作状況をお知らせください。</p></details>
+      <details><summary>共同で宣伝できますか？</summary><p>商品に合わせて、SNSでの紹介やプレスリリースなどを相談できます。ブランド表記、発信内容、役割分担は双方で確認して決めます。</p></details>
+    </section>
+
+    <section class="oem-cta journey-contact" id="oem-contact">
+      <h2>つくりたい商品について<br />お聞かせください。</h2>
+      <p class="oem-contact-copy">費用・最小ロットは要問い合わせです。数量や発売時期は未定でもご相談いただけます。</p>
+      <form id="partner-form" hidden>
+        <fieldset>
+          <legend>01　どんな開発をお考えですか？</legend>
+          <label>ご相談の目的
+            <select id="route">
+              <option value="unknown">未定・相談して決めたい</option>
+              <option value="ingredient">わん酵素を既存商品に配合</option>
+              <option value="pb">PB｜既存処方を活用</option>
+              <option value="custom">OEM｜独自の処方を開発</option>
+              <option value="partner">共同開発・共同販促</option>
+            </select>
+          </label>
+          <label>希望商品（任意）
+            <input id="product" maxlength="60" placeholder="例　犬用の米粉パン、酵素ドリンク" />
+          </label>
+          <button type="button" aria-expanded="false" aria-controls="contact-fields" id="next-step">連絡先の入力へ進む ↓</button>
+        </fieldset>
+        <fieldset id="contact-fields" hidden>
+          <legend tabindex="-1">02　ご連絡先とご相談内容</legend>
+          <label>会社名・屋号（必須）<input id="company" autocomplete="organization" required pattern=".*\S.*" maxlength="80" /></label>
+          <label>お名前（必須）<input id="person" autocomplete="name" required pattern=".*\S.*" maxlength="60" /></label>
+          <label>メールアドレス（必須）<input id="email" type="email" autocomplete="email" required maxlength="160" /></label>
+          <label>ホームページ・Instagram（任意）<input id="site" maxlength="160" placeholder="URL または @アカウント名" /></label>
+          <label>希望数量（任意）<input id="quantity" maxlength="50" placeholder="例　初回は小ロットで検討中" /></label>
+          <label>ご相談内容（任意）<textarea id="note" rows="3" maxlength="350" placeholder="商品や販売先、確認したい条件など"></textarea></label>
+          <p>下書きの作成だけでは送信されません。メールアプリで内容を確認し、送信してください。開かない場合は相談文をコピーして下記の宛先にお送りください。</p>
+          <button type="submit">メールの下書きを作成 ↗</button>
+          <button type="button" id="copy-inquiry">相談文をコピー</button>
+          <output id="copy-status" aria-live="polite"></output>
+          <textarea id="manual-copy" aria-label="手動コピー用の相談文" readonly hidden></textarea>
+        </fieldset>
+      </form>
+      <a id="direct-inquiry" href="mailto:nojiri@kouso-inc.com">メールで直接相談する　nojiri@kouso-inc.com</a>
     </section>
   </main>
 
@@ -313,7 +358,7 @@
           <summary>企業情報</summary>
           <a href="company.html">会社概要</a>
           <a href="news.html">お知らせ</a>
-          <a href="index.html#contact">お問い合わせ</a>
+          <a href="#oem-contact">お問い合わせ</a>
         </details>
       </nav>
     </div>
