@@ -113,13 +113,13 @@
   form.hidden = !endpoint;
   const shortcut = document.querySelector('.quick-inquiry');
   if (shortcut) {
-    const hero = document.querySelector('.studio');
+    const introduction = document.querySelector('#ideas, #oem-case') || document.querySelector('.studio');
     const section = get('oem-contact');
     const mobile = matchMedia('(max-width: 760px)');
     let pending = false;
     function placeShortcut() {
       pending = false;
-      shortcut.hidden = !mobile.matches || hero.getBoundingClientRect().bottom > 72 ||
+      shortcut.hidden = !mobile.matches || introduction.getBoundingClientRect().bottom > 72 ||
         section.getBoundingClientRect().top <= window.innerHeight;
     }
     function schedulePlacement() {
