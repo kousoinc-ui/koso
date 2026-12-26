@@ -12,3 +12,42 @@
 @media (min-width: 901px) and (min-height: 680px) {
   .partner-story .flow-steps article { min-height: 26svh; }
 }
+
+.partner-eyebrow {
+  display: block;
+  font: 500 clamp(13px,1vw,16px)/1.8 var(--jp);
+  letter-spacing: .06em;
+  margin-bottom: 1.25rem;
+  color: #e9e6d6;
+}
+.partner-story .section.benefits { padding-block: clamp(2.5rem,5.5vw,5.5rem); scroll-margin-top: 76px; }
+.benefits h2 { margin-bottom: clamp(1.75rem,3.5vw,3.3rem); text-wrap: balance; }
+.benefit-spread { display: grid; grid-template-columns: 1.05fr 1fr; gap: 5vw; }
+.benefit-spread figure { margin: 0; }
+.benefit-spread h3 { margin-bottom: .7rem; }
+.launch-story figure { display: grid; grid-template-columns: 6% 1fr 6%; margin-bottom: 1.9rem; }
+.launch-story figure img { grid-column: 1/-1; width: 100%; height: auto; aspect-ratio: 1.78; object-fit: cover; }
+.launch-story figcaption {
+  grid-column: 2; position: relative; margin-top: -3.6rem; padding: 1.15rem 1.5rem;
+  background: #fff; border-bottom: 2px solid #244c3e; box-shadow: 0 6px 20px #152a2110;
+}
+.launch-story figcaption span, .naming-example figcaption { font-size: 13px; font-weight: 500; letter-spacing: .04em; color: #486354; }
+.launch-story figcaption strong { display: block; text-wrap: balance; font-size: clamp(16px,1.25vw,19px); line-height: 1.65; margin-top: .35rem; }
+.launch-story a { display: inline-block; font-size: .94rem; line-height: 1.65; padding-block: .85rem; text-decoration: underline; text-underline-offset: .35em; }
+.launch-story a:hover { color: #75521d; }
+.brand-stories article + article { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #b8c6b9; }
+.brand-stories article { display: flow-root; }
+.brand-art { float: right; width: clamp(90px,9vw,132px); height: auto; margin: 0 0 .65rem 1.2rem; }
+.brand-stories .naming-example { margin-top: 1.3rem; background: #e7eee5; text-align: center; padding: 1.1rem 1rem 1.6rem; }
+.naming-example div { display: flex; justify-content: center; gap: 1.65rem; align-items: center; margin-top: 1rem; font-size: clamp(17px,1.45vw,22px); }
+.naming-example strong { display: grid; gap: .35rem; font-size: 1.2em; line-height: 1.35; }
+.naming-example em { font: 500 14px/1.6 var(--jp); padding: .18rem .65rem; background: #204738; color: white; }
+.partner-story .food-ideas { border-top: 1px solid #c7d0c4; }
+@media(max-width: 900px) {
+  .benefit-spread { grid-template-columns: 1fr; gap: 1.6rem; }
+  .brand-stories { padding-top: 1.8rem; border-top: 1px solid #b8c6b9; }
+  .brand-art { width: 22%; margin-left: .65rem; }
+  .launch-story figcaption { margin-top: -2rem; padding: .9rem 1rem; }
+  .naming-example div { gap: 1rem; }
+  .partner-eyebrow { margin-bottom: .8rem; }
+}
