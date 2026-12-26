@@ -34,6 +34,21 @@
     <meta name="twitter:description" content="いつものごはんにかけるだけ。定期購入なし・送料無料の5日間体験セット。">
     <meta name="twitter:image" content="https://kouso-inc.com/wanhug/kind-support/img/og-wankoso.jpg">
 
+    <!-- GA4: same property and privacy configuration as the corporate site. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NP5P6FYBXZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-NP5P6FYBXZ', {allow_google_signals: false, allow_ad_personalization_signals: false});
+    </script>
+    <!-- Yahoo search ad click attribution only; never count a visit or CTA as a purchase. -->
+    <script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+    <script>
+        window.yjDataLayer = window.yjDataLayer || [];
+        function ytag() { yjDataLayer.push(arguments); }
+        ytag({"type":"ycl_cookie", "config":{"ycl_use_non_cookie_storage":true}});
+    </script>
     <script>
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
@@ -1247,7 +1262,7 @@
                 <div class="quick-trust-item"><span class="quick-trust-mark">✓</span>全額返金保証</div>
                 <div class="quick-trust-item"><span class="quick-trust-mark">✓</span>定期購入なし</div>
             </div>
-            <a href="https://wanhugplus.com/cart/50140678979861:1" class="quick-trust-cta cv-link" data-cta-location="first_view">980円で5日間試してみる</a>
+            <a href="https://wanhugplus.com/cart/50140678979861:1?ref=wankoso-kidney-kind-support&amp;attributes%5Blp%5D=kidney-kind-support" class="quick-trust-cta cv-link" data-cta-location="first_view">980円で5日間試してみる</a>
             <p class="cta-reassurance">このボタンだけでは注文確定しません。次の画面で内容をご確認いただけます。</p>
             <p class="quick-trust-note">※数量限定のため、在庫がなくなり次第終了となります。</p>
             <div class="checkout-note">
@@ -1351,7 +1366,7 @@
 
         <section class="quick-trust-section quick-trust-section-compact" aria-label="レビュー後のお申し込み">
             <p class="quick-trust-title">実感の声を見て、気になった方へ。</p>
-            <a href="https://wanhugplus.com/cart/50140678979861:1" class="quick-trust-cta cv-link" data-cta-location="after_reviews">980円で5日間試してみる</a>
+            <a href="https://wanhugplus.com/cart/50140678979861:1?ref=wankoso-kidney-kind-support&amp;attributes%5Blp%5D=kidney-kind-support" class="quick-trust-cta cv-link" data-cta-location="after_reviews">980円で5日間試してみる</a>
             <p class="cta-reassurance">定期購入なし・送料無料。次の画面で内容を確認してから注文できます。</p>
         </section>
         
@@ -1512,7 +1527,7 @@
 
         <section class="quick-trust-section" aria-label="特別モニター応募">
             <p class="quick-trust-title">迷っている方も、まずは5日間から。</p>
-            <a href="https://wanhugplus.com/cart/50140678979861:1" class="quick-trust-cta cv-link" data-cta-location="final_offer">980円で5日間試してみる</a>
+            <a href="https://wanhugplus.com/cart/50140678979861:1?ref=wankoso-kidney-kind-support&amp;attributes%5Blp%5D=kidney-kind-support" class="quick-trust-cta cv-link" data-cta-location="final_offer">980円で5日間試してみる</a>
             <p class="cta-reassurance">このボタンだけでは注文確定しません。次の画面で内容をご確認いただけます。</p>
             <p class="quick-trust-note">送料無料・全額返金保証つき。定期購入ではありません。</p>
         </section>
@@ -1535,7 +1550,7 @@
     </main>
 
     <div class="fixed-cv">
-        <a href="https://wanhugplus.com/cart/50140678979861:1" class="cv-link" data-cta-location="fixed_bar">
+        <a href="https://wanhugplus.com/cart/50140678979861:1?ref=wankoso-kidney-kind-support&amp;attributes%5Blp%5D=kidney-kind-support" class="cv-link" data-cta-location="fixed_bar">
             <span class="fixed-cv-copy">
                 <span class="fixed-cv-label">定期なし・送料無料</span>
                 <span class="fixed-cv-main">980円で5日間試してみる</span>
@@ -1546,7 +1561,7 @@
 
     <script>
         const SHOP_URL = "https://wanhugplus.com/cart/50140678979861:1";
-        const ATTRIBUTION_KEYS = new Set(["gclid", "gbraid", "wbraid", "fbclid", "msclkid"]);
+        const ATTRIBUTION_KEYS = new Set(["gclid", "gbraid", "wbraid", "fbclid", "msclkid", "yclid"]);
         const TRACK_PRODUCT = {
             content_ids: ["50140678979861"],
             content_name: "わん酵素 限定モニターセット",
@@ -1577,9 +1592,9 @@
                 cta_location: label
             };
             if (window.gtag) {
-                gtag("event", "add_to_cart", ecommerceParams);
+                gtag("event", "lp_checkout_click", ecommerceParams);
             } else if (Array.isArray(window.dataLayer)) {
-                window.dataLayer.push({ event: "add_to_cart", ecommerce: ecommerceParams });
+                window.dataLayer.push({ event: "lp_checkout_click", ecommerce: ecommerceParams });
             }
         };
 
@@ -1591,6 +1606,18 @@
                     checkoutUrl.searchParams.set(key, value);
                 }
             });
+            // Identify this landing page separately from the advertising source.
+            checkoutUrl.searchParams.set("ref", "wankoso-kidney-kind-support");
+            checkoutUrl.searchParams.set("attributes[lp]", "kidney-kind-support");
+            if (pageParams.get("utm_source")?.toLowerCase() === "yahoo" &&
+                pageParams.get("utm_medium")?.toLowerCase() === "cpc") {
+                checkoutUrl.searchParams.set("attributes[ad_source]", "yahoo");
+                checkoutUrl.searchParams.set("attributes[ad_medium]", "cpc");
+                const campaign = pageParams.get("utm_campaign") || "";
+                if (/^[a-zA-Z0-9_-]{1,80}$/.test(campaign)) {
+                    checkoutUrl.searchParams.set("attributes[ad_campaign]", campaign);
+                }
+            }
             return checkoutUrl.toString();
         };
 
