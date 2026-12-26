@@ -1,5 +1,6 @@
 (() => {
   const get = id => document.getElementById(id);
+  const endpoint = 'https://formspree.io/f/mzegyarz';
   const form = get('partner-form');
   const route = get('route');
   const contact = get('contact-fields');
@@ -40,7 +41,8 @@
     track('development_input_start', route.value, true);
   });
   get('next-step').addEventListener('click', () => {
-    contact.hidden = false;    get('next-step').setAttribute('aria-expanded', 'true');
+    contact.hidden = false;
+    get('next-step').setAttribute('aria-expanded', 'true');
     contact.querySelector('legend').focus();
     contact.scrollIntoView({ block: 'start' });
     track('development_contact_step', route.value, true);
@@ -58,16 +60,50 @@
     manual.select();
     status.textContent = message;
   }
-  form.addEventListener('submit', event => {
+  const submit = form.querySelector('[type="submit"]');
+  const received = get('received');
+  form.addEventListener('submit', async event => {
     event.preventDefault();
-    const subject = partner ? 'わん酵素の共同開発について' : 'OEM・商品開発について';
-    const url = get('direct-inquiry').href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(draft());
-    if (url.length > 1900) {
-      showText('長い文章のため、下の相談文をコピーしてメールに貼り付けてください。');
-      return;
+    if (contact.hidden || submit.disabled || form.hidden) return;
+    const data = {
+      subject: partner ? 'わん酵素の共同開発について' : 'OEM・商品開発について',
+      email: get('email').value.trim(),
+      message: draft()
+    };
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20000);
+    const fields = [...form.querySelectorAll('fieldset')];
+    fields.forEach(field => { field.disabled = true; });
+    submit.disabled = true;
+    resetFeedback();
+    status.textContent = '送信中です。';
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(data), credentials: 'omit', referrerPolicy: 'origin', signal: controller.signal
+      });
+      if (!response.ok) {
+        status.textContent = response.status === 429
+          ? '現在受付が混み合っています。時間をおいてお試しいただくか、下記のメールをご利用ください。'
+          : '送信できませんでした。入力内容を確認して再度お試しください。';
+        return;
+      }
+      const result = await response.json();
+      if (result.ok !== true) throw new Error('No receipt');
+      resetFeedback();
+      form.hidden = true;
+      received.hidden = false;
+      received.focus({ preventScroll: true });
+      received.scrollIntoView({ block: "center", behavior: "instant" });
+      track('development_inquiry_success');
+      form.reset();
+    } catch {
+      status.textContent = '送信結果を確認できませんでした。入力内容は残っています。通信環境をご確認ください。';
+    } finally {
+      clearTimeout(timer);
+      fields.forEach(field => { field.disabled = false; });
+      submit.disabled = false;
     }
-    track('development_draft_request');
-    location.href = url;
   });
   get('copy-inquiry').addEventListener('click', async () => {
     if (!form.reportValidity()) return;
@@ -79,7 +115,7 @@
       showText('下の相談文を選択してコピーしてください。');
     }
   });
-  form.hidden = false;
+  form.hidden = !endpoint;
   const shortcut = document.querySelector('.quick-inquiry');
   if (shortcut) {
     const hero = document.querySelector('.studio');
