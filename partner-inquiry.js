@@ -80,6 +80,28 @@
     }
   });
   form.hidden = false;
+  const shortcut = document.querySelector('.quick-inquiry');
+  if (shortcut) {
+    const hero = document.querySelector('.studio');
+    const section = get('oem-contact');
+    const mobile = matchMedia('(max-width: 760px)');
+    let pending = false;
+    function placeShortcut() {
+      pending = false;
+      shortcut.hidden = !mobile.matches || hero.getBoundingClientRect().bottom > 72 ||
+        section.getBoundingClientRect().top <= window.innerHeight;
+    }
+    function schedulePlacement() {
+      if (!pending) requestAnimationFrame(placeShortcut);
+      pending = true;
+    }
+    window.addEventListener('scroll', schedulePlacement, { passive: true });
+    window.addEventListener('resize', schedulePlacement);
+    window.addEventListener('pageshow', schedulePlacement);
+    document.addEventListener('toggle', schedulePlacement, true);
+    shortcut.addEventListener('click', () => track('development_quick_contact'));
+    placeShortcut();
+  }
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) {
