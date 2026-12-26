@@ -1,35 +1,3 @@
-// Prepare a draft in the visitor's email app; this page does not send messages.
-(() => {
-  const form = document.getElementById('pet-inquiry');
-  const status = document.getElementById('pet-mail-status');
-  const retry = document.getElementById('pet-mail-retry');
-  if (!form || !status || !retry) return;
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const data = new FormData(form);
-    const value = (key) => String(data.get(key) || '').trim();
-    const body = [
-      '犬用・ペットサプリOEMについて相談します。', '',
-      `会社名・屋号：${value('company')}`,
-      `お名前：${value('person')}`,
-      `メールアドレス：${value('email')}`,
-      `検討しているつくり方：${value('development') || '未定'}`,
-      `希望数量：${value('quantity') || '未定'}`,
-      `ご予算：${value('budget') || '未定'}`, '',
-      '【つくりたい商品・希望の発売時期】', value('message')
-    ].join('\r\n');
-    const href = `mailto:nojiri@kouso-inc.com?subject=${encodeURIComponent('犬用・ペットサプリOEMの相談')}&body=${encodeURIComponent(body)}`;
-    retry.href = href;
-    retry.hidden = false;
-    status.textContent = 'メール作成を開始します。まだ送信されていません。メールアプリで内容を確認して送信してください。開かない場合は、上記のメールアドレスへ直接ご連絡ください。';
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', 'oem_email_start', { product_type: 'pet_supplement' });
-    }
-    window.location.href = href;
-  });
-})();
-
 // One-time, reduced-motion-aware reveals. All content remains readable without JavaScript.
 (() => {
   const page = document.querySelector('.pet-oem-page');
@@ -104,10 +72,6 @@
     }
   });
   window.matchMedia('(max-width: 760px)').addEventListener('change', () => setOpen(false));
-  document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => {
-    const select = document.querySelector('select[name="development"]');
-    if (select) select.value = a.dataset.plan;
-  }));
   const sticky = document.querySelector('.pet-floating-contact');
   const contact = document.getElementById('pet-contact');
   if (sticky && contact && 'IntersectionObserver' in window) {

@@ -26,3 +26,12 @@
 @media(max-width:370px){.pet-hero h1{font-size:28px}.pet-hero-lead{font-size:13px}.pet-intro h2,.pet-section-heading h2{font-size:23px}.pet-plan-card{padding-inline:20px}.pet-plan-card h3{font-size:21px}.plan-pb-flow{gap:4px;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr)}.plan-pb-part>strong{font-size:13px}.pet-contact h2{font-size:24px}.pet-form{padding-inline:16px}.pet-form .pet-button{font-size:11px}.pet-service-facts dd{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.pet-motion-ready .pet-reveal{opacity:1!important;translate:none!important}}
 @media print{.pet-oem-page .gh,.pet-oem-page .gh-menu,.pet-motion-toggle,.pet-floating-contact{display:none!important}.pet-motion-ready .pet-reveal{opacity:1!important;translate:none!important}.pet-section{padding-block:35px}.pet-hero{min-height:680px}.pet-hero-layout{min-height:680px}.pet-form{break-inside:avoid}}
+
+/* Shared inquiry fields in the existing light contact panel */
+.pet-contact [hidden] { display: none; }
+.pet-form fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.pet-form summary { cursor: pointer; padding: 14px 0; font-size: 14px; }
+.pet-form details { border-block: 1px solid var(--line); margin-bottom: 20px; }
+.pet-form #copy-inquiry { display: block; margin: 12px auto; min-height: 44px; text-decoration: underline; }
+.pet-form output { display: block; line-height: 1.8; }
+.pet-form :focus-visible { outline: 2px solid var(--deep); outline-offset: 3px; }

@@ -6,6 +6,13 @@
   const status = get('copy-status');
   const manual = get('manual-copy');
   const partner = document.body.classList.contains('partner-story');
+  const topic = partner ? 'partner' : form.dataset.topic || 'oem';
+  const subjects = {
+    partner: 'わん酵素の共同開発について',
+    pet: '犬用サプリメントのOEM・PBについて',
+    'small-lot': '小ロットの酵素ドリンクOEMについて',
+    oem: 'OEM・商品開発について'
+  };
   if (partner) route.value = 'partner';
   const tracked = new Set();
   // Only fixed category codes, never form text or the generated mailto URL.
@@ -13,7 +20,7 @@
     if (once && tracked.has(event)) return;
     tracked.add(event);
     if (typeof window.gtag === 'function') {
-      window.gtag('event', event, { page_type: partner ? 'partner' : 'oem', choice: code });
+      window.gtag('event', event, { page_type: topic, choice: code });
     }
   }
   function resetFeedback() {
@@ -21,6 +28,14 @@
     manual.hidden = true;
     manual.value = '';
   }
+  document.querySelectorAll('[data-plan]').forEach(link => {
+    link.addEventListener('click', () => {
+      route.value = link.dataset.plan;
+      route.closest('details').open = true;
+      resetFeedback();
+      track('development_choice');
+    });
+  });
   route.addEventListener('change', () => track('development_choice'));
   form.addEventListener('input', () => {
     resetFeedback();
@@ -28,10 +43,10 @@
   });
   form.addEventListener('focusin', () => track('development_contact_step', route.value, true));
   function draft() {
-    return ['商品開発について相談します。','希望：' + route.selectedOptions[0].textContent,
+    return [subjects[topic],'希望：' + route.selectedOptions[0].textContent,
       ...Object.entries({product:'商品', company:'会社名・屋号', person:'お名前', email:'メールアドレス',
-        site:'Web・SNS', quantity:'希望数量', note:'相談内容'})
-        .filter(([id]) => get(id).value.trim())
+        site:'Web・SNS', 'inquiry-quantity':'希望数量', budget:'予算', note:'相談内容'})
+        .filter(([id]) => get(id)?.value.trim())
         .map(([id, label]) => label + '：' + get(id).value.trim())].join('\r\n');
   }
   function showText(message) {
@@ -46,7 +61,7 @@
     event.preventDefault();
     if (submit.disabled || form.hidden) return;
     const data = {
-      subject: partner ? 'わん酵素の共同開発について' : 'OEM・商品開発について',
+      subject: subjects[topic],
       email: get('email').value.trim(),
       message: draft()
     };
@@ -64,7 +79,7 @@
       });
       if (!response.ok) {
         status.textContent = response.status === 429
-          ? '現在受付が混み合っています。時間をおいてお試しいただくか、下記のメールをご利用ください。'
+          ? '現在受付が混み合っています。時間をおいてお試しいただくか、ページ内のメールをご利用ください。'
           : '送信できませんでした。入力内容を確認して再度お試しください。';
         return;
       }
