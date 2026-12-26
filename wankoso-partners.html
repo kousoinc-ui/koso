@@ -33,9 +33,10 @@
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
   <link rel="stylesheet" href="oem-service.css" />
-  <link rel="stylesheet" href="partner-story.css" />
+  <link rel="stylesheet" href="partner-story.css?v=ideas1" />
   <script defer src="oem-service.js"></script>
   <script defer src="footer-nav.js"></script>
+  <script defer src="partner-inquiry.js"></script>
 </head>
 
 <body class="sub-page oem-page partner-story">
@@ -114,6 +115,36 @@
         </div>
       </section>
 
+      <section class="section ideas" id="ideas" aria-labelledby="ideas-title">
+        <p class="section-kicker">Product ideas</p>
+        <h2 id="ideas-title">貴社の商品なら、どう使う？</h2>
+        <p>以下は共同開発の企画例です。製造方法や原材料に合わせて、試作の可否から相談できます。</p>
+        <div class="idea-list">
+          <article>
+            <span>01</span>
+            <h3>犬用米粉パン</h3>
+            <p>看板の米粉パンを、ひと口サイズの季節限定品に。発酵液を加えたときの生地の水分量や、焼き上がりの香りを確かめます。</p>
+            <a href="#oem-contact" data-idea="bread">米粉パンを相談する ↘</a>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>犬用ジャーキー</h3>
+            <p>地元の肉を使った成形ジャーキーに、わん酵素を練り込む企画です。肉の風味を生かせる配合や、乾燥後の硬さを検討します。</p>
+            <a href="#oem-contact" data-idea="jerky">ジャーキーを相談する ↘</a>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>ドッグフード</h3>
+            <p>いつものフードと、食べる直前にかけるわん酵素の小袋をセットに。フードへの配合と別添えの違いを、使いやすさや包装から比較します。</p>
+            <a href="#oem-contact" data-idea="food">フードを相談する ↘</a>
+          </article>
+        </div>
+        <div class="partner-pitch">
+          <h3>貴社のこだわりを、<br />両社のお客様へ。</h3>
+          <p>貴社からは原料や製法のこだわりを、酵素株式会社からは発酵素材を選んだ理由を紹介する企画をご提案します。「わん酵素配合」の表記は実際の配合を確認したうえで、ロゴの使用やSNS・プレスリリースでの共同告知とあわせて個別に相談します。</p>
+        </div>
+      </section>
+
       <section class="section oem-process" id="development">
         <div class="section-head">
           <p class="section-kicker">Process</p>
@@ -160,9 +191,31 @@
     </article>
 
     <section class="oem-cta" id="oem-contact">
-      <h2>どんな商品に、わん酵素を加えたいですか？</h2>
-      <p class="oem-contact-copy">ブランド名と、検討中の商品をお知らせください。<br />費用・最小ロットは要問い合わせです。ブランド表記や共同販促の条件も個別にご相談ください。</p>
-      <a class="oem-button" href="mailto:nojiri@kouso-inc.com?subject=%E3%80%8C%E3%82%8F%E3%82%93%E9%85%B5%E7%B4%A0%E9%85%8D%E5%90%88%E3%80%8D%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E5%90%8D%EF%BC%9A%0D%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%EF%BC%9A%0D%0A%E6%A4%9C%E8%A8%8E%E4%B8%AD%E3%81%AE%E5%95%86%E5%93%81%EF%BC%9A%0D%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A" style="background: white; color: var(--oem-deep)">メールで共同開発を相談する →</a>
+      <h2>共同開発のご相談</h2>
+      <p class="oem-contact-copy">商品のアイデアだけでもご相談ください。<br />費用・最小ロットは要問い合わせです。</p>
+      <form id="partner-form" hidden>
+        <label>ご検討中の商品
+          <select id="idea-type">
+            <option value="other">その他・まだ決まっていない</option>
+            <option value="bread">犬用米粉パン</option>
+            <option value="jerky">犬用ジャーキー</option>
+            <option value="food">ドッグフード</option>
+            <option value="cookie">犬用クッキー・焼き菓子</option>
+          </select>
+        </label>
+        <label>会社名・ブランド名（任意）
+          <input id="idea-brand" maxlength="70" autocomplete="organization" />
+        </label>
+        <label>ご相談内容（任意）
+          <textarea id="idea-note" rows="3" maxlength="300" placeholder="例　自社の米粉パンで試作したい。共同告知の方法も知りたい。"></textarea>
+        </label>
+        <p>入力内容をメールアプリに引き継ぎます。内容をご確認のうえ、アプリから送信してください。</p>
+        <button type="submit">相談メールを作成する ↗</button>
+        <button type="button" id="copy-inquiry">相談内容をコピー</button>
+        <output id="copy-status" aria-live="polite"></output>
+        <textarea id="manual-copy" aria-label="手動コピー用の相談内容" readonly hidden></textarea>
+      </form>
+      <a id="direct-inquiry" class="oem-button" href="mailto:nojiri@kouso-inc.com?subject=%E3%80%8C%E3%82%8F%E3%82%93%E9%85%B5%E7%B4%A0%E9%85%8D%E5%90%88%E3%80%8D%E5%85%B1%E5%90%8C%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%83%BB%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E5%90%8D%EF%BC%9A%0D%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%EF%BC%9A%0D%0A%E6%A4%9C%E8%A8%8E%E4%B8%AD%E3%81%AE%E5%95%86%E5%93%81%EF%BC%9A%0D%0A%E7%9B%B8%E8%AB%87%E3%81%97%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A" style="background: white; color: var(--oem-deep)">メールで共同開発を相談する →</a>
       <p class="oem-contact-copy">酵素株式会社　野尻 明宏<br />nojiri@kouso-inc.com</p>
     </section>
   </main>
