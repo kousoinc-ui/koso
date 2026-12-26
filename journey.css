@@ -85,3 +85,25 @@
 @media (max-width: 760px) {
   .journey-link + .journey-link { margin-left: 0; display: block; width: fit-content; }
 }
+
+.quick-inquiry { display: none; }
+@media (max-width: 760px) {
+  body:not(.menu-open) .quick-inquiry:not([hidden]) {
+    position: fixed;
+    z-index: 40;
+    bottom: calc(.85rem + env(safe-area-inset-bottom, 0px));
+    right: 5vw;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 46px;
+    padding: .75rem 1.25rem;
+    background: #193c32;
+    color: white;
+    border: 1px solid #ffffffa3;
+    box-shadow: 0 4px 16px #13281f26;
+    border-radius: 2rem;
+    font-size: .88rem;
+  }
+  html:has(.quick-inquiry) { scroll-padding-bottom: 5rem; }
+}
