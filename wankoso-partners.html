@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;900&amp;family=Noto+Serif+JP:wght@700&amp;display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="home.css?v=partners2" />
   <link rel="stylesheet" href="subpage.css" />
@@ -33,11 +33,12 @@
 </script>
   <link rel="stylesheet" href="oem-listing.css" />
   <link rel="stylesheet" href="oem-service.css" />
-  <link rel="stylesheet" href="partner-story.css?v=visual1" />
-  <script defer src="oem-service.js"></script>
+  <link rel="stylesheet" href="partner-story.css?v=photo1" />
+  <script defer src="oem-service.js?v=photo1"></script>
   <script defer src="footer-nav.js"></script>
 
   <link rel="stylesheet" href="journey.css?v=visual1" />
+  <link rel="stylesheet" href="oem-editorial.css?v=1" />
   <script defer src="partner-inquiry.js?v=unified1"></script>
 </head>
 
@@ -83,9 +84,8 @@
           <img src="assets/pet-oem-lifestyle.webp" alt="食事を用意する飼い主と犬" loading="lazy" />
         </div>
         <div class="studio-copy">
-          <p>WAN KOSO <span>×</span> YOUR BRAND</p>
-          <h1 id="partner-title">「わん酵素配合」の<br />共同開発パートナー募集</h1>
-          <p>貴社の犬用おやつやフードに、発酵素材を。<br />試作から発売後の発信まで、ご一緒しませんか。</p>
+          <h1 id="partner-title">わん酵素を使った<br />犬用食品の共同開発</h1>
+          <p>犬用おやつやフードの開発パートナーを募集しています。今の製法でわん酵素を使えるか、一緒に検討します。</p>
           <a href="#collab-case">米粉クッキーの事例を見る <span aria-hidden="true">↘</span></a>
         </div>
         <div class="studio-controls" role="group" aria-label="共同開発の写真を選択" hidden>
@@ -97,88 +97,48 @@
       <nav class="partner-path" aria-label="パンくず">
         <a href="/">ホーム</a> ／ <a href="oem.html">OEM</a> ／ パートナー募集
       </nav>
-      <section class="section oem-strengths" id="collab-case">
-        <div class="section-head">
-          <p class="section-kicker">わんこのおやつ工房 Le Ponta × 酵素株式会社</p>
-          <h2>米粉クッキーに、わん酵素を。</h2>
-          <p class="section-lead">Le Pontaの手作りおやつの製造技術と、酵素株式会社の植物発酵素材を組み合わせて生まれたのが「米粉クッキー（わん酵素入り）」です。きな粉味と紫芋味の2種類で、手から一枚ずつ渡せるおやつに仕上げました。</p>
-        </div>
-      </section>
-
-      <section class="section oem-intro">
-        <figure class="extract-photo">
-          <img src="assets/enzyme-fermented-extract.jpg" alt="容器から流れ落ちる発酵エキス" loading="lazy" />
-        </figure>
+      <section class="section partner-case" id="collab-case">
         <div>
-          <p class="section-kicker">Partnership</p>
-          <h2>いつもの味に、<br />発酵という選択肢を。</h2>
-          <p>「わん酵素」は、液体の植物性発酵食品です。貴社が大切にしてきた素材や食感を生かしながら、どの工程で、どのように加えるかを一緒に考えます。</p>
+          <p>共同開発事例</p>
+          <h2>わん酵素入りの<br />米粉クッキー</h2>
+        </div>
+        <div>
+          <h3>わんこのおやつ工房 Le Ponta × 酵素株式会社</h3>
+          <p>Le Pontaの米粉生地に、液体の植物性発酵食品「わん酵素」を加えました。きな粉味と紫芋味の2種類で、愛犬に一枚ずつ手渡せる大きさです。</p>
+          <p>例えば、焼き菓子に発酵液を加えると、生地の水分量が変わります。試作では、焼き上がりの食感や香りを確かめます。</p>
         </div>
       </section>
       <section class="section ideas" id="ideas" aria-labelledby="ideas-title">
-        <p class="section-kicker">Product ideas</p>
-        <h2 id="ideas-title">貴社の商品なら、どう使う？</h2>
-        <p>以下は共同開発の企画例です。製造方法や原材料に合わせて、試作の可否から相談できます。</p>
-        <div class="idea-list">
-          <article>
-            <div class="idea-art"><img src="assets/idea-bread.svg" alt="" width="200" height="160" loading="lazy" /><span>01</span></div>
-            <h3>犬用米粉パン</h3>
-            <strong>生地に混ぜる</strong>
-            <p>看板の米粉パンを、ひと口サイズの季節限定品に。発酵液を加えたときの生地の水分量や、焼き上がりの香りを確かめます。</p>
-          </article>
-          <article>
-            <div class="idea-art"><img src="assets/idea-jerky.svg" alt="" width="200" height="160" loading="lazy" /><span>02</span></div>
-            <h3>犬用ジャーキー</h3>
-            <strong>成形前に練り込む</strong>
-            <p>地元の肉を使った成形ジャーキーに、わん酵素を練り込む企画です。肉の風味を生かせる配合や、乾燥後の硬さを検討します。</p>
-          </article>
-          <article>
-            <div class="idea-art"><img src="assets/idea-food.svg" alt="" width="200" height="160" loading="lazy" /><span>03</span></div>
-            <h3>ドッグフード</h3>
-            <strong>小袋で添える</strong>
-            <p>いつものフードと、食べる直前にかけるわん酵素の小袋をセットに。フードへの配合と別添えの違いを、使いやすさや包装から比較します。</p>
-          </article>
+        <div class="idea-picture">
+          <img src="assets/enzyme-fermented-extract.jpg" alt="容器から流れ落ちる液体の発酵素材" loading="lazy" />
+        </div>
+        <div>
+          <h2 id="ideas-title">わん酵素の使い方</h2>
+          <p>以下は企画例です。実際に配合できるかは、原材料と製造工程を確認して判断します。</p>
+          <dl>
+            <div><dt>米粉パンの生地に混ぜる</dt><dd>発酵液を加えた生地の水分量を調整し、焼き上がりの香りと食感を確かめます。</dd></div>
+            <div><dt>ジャーキーの成形前に練り込む</dt><dd>肉の風味が残る配合を探り、乾燥後の硬さを確認します。</dd></div>
+            <div><dt>ドッグフードに小袋を添える</dt><dd>食べる直前にかける方法です。フード自体の配合を変えずに、セット商品として企画できます。</dd></div>
+          </dl>
         </div>
       </section>
-    <section class="section roles">
-      <p class="section-kicker">Collaboration</p>
-      <h2>貴社の看板商品に、<br />発酵素材という新しい特徴を。</h2>
-      <div class="role-pair">
-        <div>
-          <img src="assets/wankoso-cookie.webp" alt="" width="1536" height="1024" loading="lazy" />
-          <h3>貴社の看板商品</h3>
-          <p>こだわりの製法と、お客様を知る強み</p>
+      <section class="section roles">
+        <div class="partner-product">
+          <img src="assets/wankoso-10ml.png" alt="わん酵素の個包装スティック" loading="lazy" />
         </div>
-        <span aria-hidden="true">×</span>
         <div>
-          <img src="assets/enzyme-fermented-extract.jpg" alt="" width="1200" height="800" loading="lazy" />
-          <h3>酵素株式会社のわん酵素</h3>
-          <p>発酵素材の提供と、配合・企画のご提案</p>
+          <h2>共同開発でできること</h2>
+          <h3>定番商品を生かした新商品の試作</h3>
+          <p>例えば、いつもの米粉パンを季節限定のひと口サイズに。貴社が大切にしている製法を伺い、当社が発酵素材の使い方を提案します。</p>
+          <h3>パッケージでの「わん酵素配合」の表記</h3>
+          <p>売り場で定番品との違いが伝わるように、実際の配合を確認したうえで、商品名やパッケージの表記、ロゴの使用について相談します。</p>
+          <h3>両社のお客様に向けた発売のお知らせ</h3>
+          <p>貴社からは製法の工夫を、当社からは素材を選んだ理由を紹介できます。SNSやプレスリリースでの告知は、内容と時期を両社で決めます。</p>
         </div>
-      </div>
-
-      <div class="benefits">
-        <article>
-          <span>01</span>
-          <h3>定番を季節限定の一品に</h3>
-          <p>例えば、人気の米粉パンを季節限定のおやつに。今の製法を出発点に、わん酵素を加えても香りや食感を生かせるか、試作で確かめます。</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>売り場で伝わる素材の特徴</h3>
-          <p>いつもの商品と何が違うのか。実際の配合を確認し、「わん酵素配合」の表記やロゴの使用、売り場での説明を両社で相談します。</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>両社のお客様への発信</h3>
-          <p>貴社は製法のこだわりを、酵素株式会社は発酵素材を選んだ理由を。両社のSNSやプレスリリースでの紹介は、内容と時期を相談して決めます。</p>
-        </article>
-      </div>
-    </section>
+      </section>
       <section class="section oem-process" id="development">
         <div class="section-head">
-          <p class="section-kicker">Process</p>
-          <h2>一緒につくる。<br />一緒に届ける。</h2>
+          <h2>相談から発売までの流れ</h2>
           <p class="section-lead">「人気の焼き菓子に新しい味を加えたい」「犬用フードの新シリーズを企画したい」。そんな構想の段階からご相談ください。</p>
           <div class="process-film" aria-hidden="true">
             <img class="current" src="assets/mtg.webp" alt="" loading="lazy" />
@@ -220,8 +180,7 @@
       </section>
     </article>
     <section class="section questions" id="faq">
-      <p class="section-kicker">FAQ</p>
-      <h2>ご相談の前に</h2>
+      <h2>よくあるご質問</h2>
       <details><summary>既存商品や自社工場での製造も相談できますか？</summary><p>現在の原材料、加熱・乾燥工程、製造場所をお知らせください。液体のわん酵素を加えられるか、製造条件を確認して個別に検討します。</p></details>
       <details><summary>共同で宣伝できますか？</summary><p>商品に合わせて、SNSでの紹介やプレスリリースなどを相談できます。ブランド表記、発信内容、役割分担は双方で確認して決めます。</p></details>
       <details><summary>費用と最低ロットはどのくらいですか？</summary><p>費用・最小ロットは要問い合わせです。商品形態、配合、包装、希望数量により異なります。未定の項目は空欄のままで構いません。</p></details>
@@ -238,9 +197,8 @@
 
     <section class="oem-cta journey-contact" id="oem-contact">
       <div class="consult-intro">
-        <p class="section-kicker">Contact</p>
-      <h2>貴社のおやつやフードに、<br />わん酵素を加えるには？</h2>
-      <p class="oem-contact-copy">商品のイメージが固まっていなくても大丈夫です。<br />費用・最小ロットは要問い合わせです。</p>
+        <h2>共同開発のご相談</h2>
+        <p class="oem-contact-copy">今のおやつやフードについてお聞かせください。<br />費用・最小ロットは要問い合わせです。</p>
         <img src="assets/pet-oem-lifestyle.webp" loading="lazy" alt="" />
       </div>
       <form id="partner-form" hidden>
