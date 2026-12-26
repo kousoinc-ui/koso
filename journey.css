@@ -4,7 +4,7 @@
   margin-bottom: 1.25rem;
   text-wrap: balance;
 }
-.oem-page .examples { padding-top: 0; }
+
 .routes {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
@@ -19,17 +19,6 @@
 .routes dl { width: 100%; margin-bottom: 1rem; font-size: .88rem; }
 .routes dt { font-weight: 600; padding-top: .7rem; border-top: 1px solid #223e3333; }
 .routes dd { margin: .25rem 0 .8rem; }
-.routes a, .journey-link, .role-pair + p + a {
-  display: inline-block;
-  padding: .8rem 0;
-  font-size: .9rem;
-  border-bottom: 1px solid currentColor;
-}
-.routes a:first-of-type { margin-top: auto; }
-.routes a[data-route] { border: none; font-weight: 700; }
-.journey-link { margin-top: 1.5rem; }
-.routes a:hover, .journey-link:hover { color: var(--accent); }
-.oem-strengths .journey-link:hover { color: white; }
 .oem-page .roles { padding-bottom: 3rem; }
 .partner-story .roles { padding-bottom: 5rem; }
 .role-pair {
@@ -62,7 +51,7 @@
 }
 #partner-form p, #partner-form output { color: #e3eee7; font-size: .84rem; margin-block: 1rem; }
 #partner-form button { padding: .85rem 1.1rem; border-radius: 2rem; border: 1px solid #c4d7ca; margin: 1rem .6rem .4rem 0; color:white; }
-#partner-form button:is([type=submit],#next-step) { background: white; color: #193c32; }
+#partner-form button[type=submit] { background: white; color: #193c32; }
 #partner-form :focus-visible { outline: 3px solid #f4d88f; outline-offset: 3px; }
 #direct-inquiry { color: white; text-decoration: underline; text-underline-offset: .25em; overflow-wrap: anywhere; font-size: .9rem; }
 .oem-page .journey-contact { padding-inline: 6vw; }
@@ -76,16 +65,12 @@
 }
 #partner-form #manual-copy[hidden] { display: none; }
 #partner-form :is(input,select,textarea), .routes article { scroll-margin-top: 110px; }
-.route-jump { display: none; }
-@media(max-width: 850px) {
-  .route-jump { display: grid; margin-top: 1.25rem; }
-  .route-jump a { padding: .8rem 0; border-bottom: 1px solid #223e3340; font-size: .9rem; }
-}
-.journey-link + .journey-link { margin-left: 1rem; }
-@media (max-width: 760px) {
-  .journey-link + .journey-link { margin-left: 0; display: block; width: fit-content; }
-}
-
+#partner-form summary { cursor: pointer; padding: 1rem 0; }
+#partner-form details { margin-top: 1rem; border-block: 1px solid #ffffff55; }
+#partner-form details[open] { padding-bottom: 1rem; }
+.references a { display: block; width: fit-content; padding: .75rem 0; text-decoration: underline; text-underline-offset: .25em; }
+.references a:hover { color: var(--accent); }
+.journey-contact h2 { text-wrap: balance; }
 .quick-inquiry { display: none; }
 @media (max-width: 760px) {
   body:not(.menu-open) .quick-inquiry:not([hidden]) {

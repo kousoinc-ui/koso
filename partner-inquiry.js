@@ -3,11 +3,9 @@
   const endpoint = 'https://formspree.io/f/mzegyarz';
   const form = get('partner-form');
   const route = get('route');
-  const contact = get('contact-fields');
   const status = get('copy-status');
   const manual = get('manual-copy');
   const partner = document.body.classList.contains('partner-story');
-  const products = { bread: '犬用米粉パン', jerky: '犬用ジャーキー', food: 'ドッグフード' };
   if (partner) route.value = 'partner';
   const tracked = new Set();
   // Only fixed category codes, never form text or the generated mailto URL.
@@ -23,30 +21,12 @@
     manual.hidden = true;
     manual.value = '';
   }
-  document.querySelectorAll('[data-route],[data-idea],[data-method],[data-case]').forEach(link => {
-    link.addEventListener('click', () => {
-      const data = link.dataset;
-      if (data.case) return track('development_case_click', data.case);
-      if (data.method) return track('development_detail_click', data.method);
-      if (data.idea) get('product').value = products[data.idea];
-      route.value = data.route || 'ingredient';
-      if (data.idea === 'food') route.value = 'partner';
-      resetFeedback();
-      track('development_choice', data.idea || route.value);
-    });
-  });
   route.addEventListener('change', () => track('development_choice'));
   form.addEventListener('input', () => {
     resetFeedback();
     track('development_input_start', route.value, true);
   });
-  get('next-step').addEventListener('click', () => {
-    contact.hidden = false;
-    get('next-step').setAttribute('aria-expanded', 'true');
-    contact.querySelector('legend').focus();
-    contact.scrollIntoView({ block: 'start' });
-    track('development_contact_step', route.value, true);
-  });
+  form.addEventListener('focusin', () => track('development_contact_step', route.value, true));
   function draft() {
     return ['商品開発について相談します。','希望：' + route.selectedOptions[0].textContent,
       ...Object.entries({product:'商品', company:'会社名・屋号', person:'お名前', email:'メールアドレス',
@@ -64,7 +44,7 @@
   const received = get('received');
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (contact.hidden || submit.disabled || form.hidden) return;
+    if (submit.disabled || form.hidden) return;
     const data = {
       subject: partner ? 'わん酵素の共同開発について' : 'OEM・商品開発について',
       email: get('email').value.trim(),
