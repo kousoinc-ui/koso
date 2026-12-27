@@ -72,3 +72,54 @@
 }
 
 .benefit-list li p { text-wrap: balance; }
+
+/* Illustrated examples, not selectable options. */
+.pr-media {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 1rem 0 .25rem;
+  padding: 1rem .4rem;
+  background: #edf1e9;
+  color: #234639;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.pr-media > div + div { border-left: 1px solid #c6d4c9; }
+.pr-media svg {
+  display: block;
+  margin: 0 auto .4rem;
+  width: 44px;
+  height: 44px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.pr-media strong { display: block; font-size: 15px; font-weight: 600; }
+.benefit-contact {
+  border-top: 1px solid #bcc9bf;
+  padding-top: 2rem;
+  text-align: center;
+}
+.benefit-contact a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background: #193c32;
+  color: white;
+  border-radius: 3rem;
+}
+.benefit-contact a:hover { background: #345c49; }
+@media (max-width: 1010px) {
+  .pr-media { grid-template-columns: repeat(2, 1fr); row-gap: 1.25rem; }
+  .pr-media > div:nth-child(3) { border-left: 0; }
+}
+@media (max-width: 760px) {
+  .benefit-contact p { text-wrap: balance; }
+  .benefit-contact a { width: 100%; padding-inline: .5rem; font-size: 15px; }
+}
