@@ -113,7 +113,7 @@
   form.hidden = !endpoint;
   const shortcut = document.querySelector('.quick-inquiry');
   if (shortcut) {
-    const introduction = document.querySelector('#ideas, #oem-case') || document.querySelector('.studio');
+    const introduction = document.querySelector('.benefit-contact, #ideas, #oem-case') || document.querySelector('.studio');
     const section = get('oem-contact');
     const mobile = matchMedia('(max-width: 760px)');
     let pending = false;
