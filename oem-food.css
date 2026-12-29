@@ -41,7 +41,9 @@ main p+h3 { margin-top:26px }
   cursor:pointer;
 }
 .consult:hover,main button[type=submit]:hover { background:#276a59 }
-.jump { display:flex; justify-content:space-between; padding-block:22px; font-size:14px; border-bottom:1px solid var(--rule) }
+.jump { display:flex; justify-content:center; padding-block:10px; font-size:14px; border-bottom:1px solid var(--rule) }
+.jump a { flex:1; text-align:center; padding:11px 0; }
+.jump a+a { border-left:1px solid var(--rule) }
 .jump a:after { content:" ↓"; color:#936d33 }
 .more { display:inline-block; padding-top:22px; border-bottom:1px solid; font-weight:600; font-size:15px }
 .more:hover,.jump a:hover { color:#916328 }
@@ -73,8 +75,7 @@ main summary,main button { cursor:pointer }
 #faq summary::-webkit-details-marker { display:none }
 #faq summary:after { content:"＋" }
 #faq details[open] summary:after { content:"−" }
-#faq details p,.references a { display:block; margin-top:14px }
-.references a { text-decoration:underline }
+#faq details p { display:block; margin-top:14px }
 #partner-form,#received { color:#253f38; padding:clamp(18px,3vw,46px); background:white; min-width:0; grid-column:2; grid-row:1/3 }
 #contact-fields { border:none; min-width:0 }
 #contact-fields :is(label,details,p,output) { display:block; margin-top:16px }
