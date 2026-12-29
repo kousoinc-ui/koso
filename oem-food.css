@@ -165,3 +165,4 @@ main summary,main button { cursor:pointer }
   .markets { grid-template-columns:100% }
   .markets svg { max-height:135px }
 }
+.food-hero .first-step { margin-top:12px; font-size:14px; line-height:1.7 }
