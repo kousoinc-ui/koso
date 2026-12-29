@@ -27,7 +27,9 @@
   padding:16px 28px; border-radius:40px; margin-top:30px; cursor:pointer;
 }
 .pet-button:hover,.pet-floating-contact:hover { background:#286959 }
-.contents { justify-content:space-between; border-bottom:1px solid var(--rule); font-size:14px; padding-block:22px }
+.contents { justify-content:center; border-bottom:1px solid var(--rule); font-size:14px; padding-block:10px }
+.contents a { flex:1; text-align:center; padding:11px 0; }
+.contents a+a { border-left:1px solid var(--rule) }
 .contents a:after { content:" ↓"; color:#936d33 }
 .more { display:inline-block; padding-top:23px; border-bottom:1px solid; font-weight:600; font-size:15px }
 .more:hover,.contents a:hover { color:#916328 }
