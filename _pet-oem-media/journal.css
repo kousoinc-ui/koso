@@ -128,3 +128,44 @@ h1,h2,h3,nav { font-weight:800 }
  .cover { border-radius:16px }
  tbody th { border-radius:12px }
 }
+
+/* Keep the comparison controls within reach while reading results. */
+.filters { padding:10px 0; background:#fdfbf6; border-bottom:1px solid var(--line) }
+@media(min-height:560px){
+ .filters { position:sticky; top:0; z-index:2 }
+ #manufacturers a { scroll-margin-top:140px }
+}
+@media(max-width:800px){
+ .filters { display:grid; grid-template-columns:repeat(3,1fr); gap:6px }
+ .filters button { padding:4px 0; font-size:14px }
+}
+.copy-tools { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:-10px 0 20px; font-size:14px }
+.copy-tools button { font-weight:bold; color:var(--ink) }
+.cover span[aria-hidden],.jump span { display:inline-block; margin-left:12px }
+@media(hover:hover){
+ button:hover:not([aria-pressed=true]),tbody tr:hover td { background:#eaf1ec }
+ nav a:hover { color:var(--blue) }
+}
+@media(prefers-reduced-motion:no-preference){
+ html { scroll-behavior:smooth }
+ @keyframes enter { from { opacity:.45; transform:translateY(12px) } }
+ @keyframes settle { from { transform:translateY(9px) scale(.97) } }
+ .arrived,.cover>div,.mast h1 { animation:enter .42s ease-out }
+ .cover img { animation:settle .55s ease-out; transform-origin:bottom center }
+ .notes article:nth-child(2) { animation-delay:55ms; animation-fill-mode:backwards }
+ .notes article:nth-child(3) { animation-delay:110ms; animation-fill-mode:backwards }
+ .cover b,.jump,.button,button,nav a,.cover img,.cover span[aria-hidden],.jump span {
+   transition:transform .22s ease,background-color .18s,color .18s,border-color .18s
+ }
+ .cover:active b,.jump:active,button:active,.button:active { transform:scale(.97) }
+ @media(hover:hover){
+  .cover:hover img { transform:scale(1.025) }
+  .cover:hover span[aria-hidden] { transform:translateX(5px) }
+  .jump:hover span { transform:translateY(3px) }
+ }
+ @supports (animation-timeline:scroll()){
+  @keyframes read { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+  .mast::before { content:""; position:fixed; inset:0 0 auto; height:3px; z-index:3; pointer-events:none;
+    background:var(--blue); transform-origin:left; animation:read linear both; animation-timeline:scroll(root) }
+ }
+}
