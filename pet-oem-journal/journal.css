@@ -1,0 +1,72 @@
+.gh { background:white }
+main {
+  --pine:#164b40;
+  --paper:#f7f5ec;
+  --rule:#d5ddd6;
+  padding-top:84px;
+  color:#253f38;
+  font-size:16px;
+  line-height:1.95;
+  letter-spacing:.035em;
+  overflow-wrap:anywhere;
+}
+main [hidden] { display:none }
+.inside { width:min(88%,1120px); margin:auto }
+.crumbs { font-size:13px; padding-block:18px; color:#566862 }
+.crumbs a:hover,main th a:hover { text-decoration:underline }
+.mast { padding:44px 0 58px }
+.kicker { color:#79602f; font-weight:600; font-size:14px }
+.kicker:before { content:""; display:inline-block; width:32px; height:1px; background:currentColor; vertical-align:middle; margin-right:12px }
+main h1,main h2 { font:700 clamp(26px,2.5vw,38px)/1.55 var(--serif); color:var(--pine); margin-bottom:22px }
+main h1 { font-size:clamp(26px,4.15vw,60px); margin-top:14px; word-break:keep-all }
+.mast p,.invite p,.comparison>p { max-width:50em }
+.feature { display:grid; grid-template-columns:52% 48%; background:var(--paper); align-items:center }
+.feature img { width:100%; height:100%; min-height:0; object-fit:cover }
+.feature div { padding:5vw min(8vw,126px) 5vw 6vw }
+.feature h2 { margin-top:12px; font-size:clamp(28px,3vw,50px) }
+.more { display:inline-block; border-bottom:1px solid; font-weight:600; margin-top:24px }
+.feature:hover .more,.more:hover,.guides a:hover { color:#865921 }
+.guides,.reading { padding-block:clamp(52px,7vw,94px) }
+.guides a { display:grid; grid-template-columns:20% 1fr auto; align-items:center; padding-block:25px; border-top:1px solid var(--rule); font-size:19px; font-weight:600 }
+.guides a:after { content:"→"; color:var(--pine) }
+.guides span { color:#79602f; font-size:14px }
+.invite { background:var(--pine); color:white; padding-block:55px }
+.invite h2 { color:inherit }
+.button { display:inline-block; background:var(--paper); color:var(--pine); padding:13px 26px; font-weight:600; margin-top:22px; border-radius:40px }
+.button:hover { background:white }
+.note { color:#52655c; font-size:14px; margin-top:16px }
+article .mast { border-bottom:1px solid var(--rule) }
+.comparison { padding-top:48px }
+.filters { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px }
+.filters button { background:white; color:var(--pine); font:600 15px var(--jp); border-radius:28px; border:1px solid #88a49a; padding:10px 19px; min-height:44px; cursor:pointer }
+.filters button[aria-pressed=true] { background:var(--pine); color:white }
+table { border-collapse:collapse; width:100%; table-layout:fixed; line-height:1.8 }
+caption { text-align:left; font-size:14px; padding:16px 0 }
+main th,main td { padding:20px; vertical-align:top; border-bottom:1px solid var(--rule); text-align:left }
+thead { background:var(--pine); color:white }
+thead th:first-child { width:27% }
+tbody th { color:var(--pine); background:#f2f6f2 }
+tbody small { display:block; margin-top:4px; color:#79602f }
+.reading { width:min(88%,760px); margin:auto }
+.reading section+section { margin-top:54px }
+.reading p+p { margin-top:18px }
+blockquote { border-left:3px solid #a38750; background:var(--paper); padding:24px; margin-bottom:18px }
+@media(max-width:800px) {
+  main { padding-top:74px }
+  .mast { padding:25px 0 34px }
+  .crumbs { font-size:12px }
+  .feature { display:flex; flex-direction:column }
+  .feature img { height:auto }
+  .feature div { padding:28px 6% 36px; width:100% }
+  .guides a { grid-template-columns:1fr auto; font-size:17px; padding:18px 0; gap:3px 12px }
+  .guides span { grid-column:1/-1 }
+  .comparison { padding-top:32px }
+  main h2 { font-size:24px }
+  .filters button { font-size:14px; padding:8px 14px }
+  table,caption,tbody,tr,td,th { display:block }
+  thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  tbody th { padding:14px; font-size:17px; border:0 }
+  main td { padding:12px 0; border:0 }
+  main td:last-child { padding:0 0 24px }
+  main td:last-child:before { content:"質問例"; color:#79602f; font-weight:600; margin-right:10px }
+}
