@@ -175,3 +175,8 @@ h1,h2,h3,nav { font-weight:800 }
 .lot-tool input { display:block; width:100%; margin-top:6px; padding:8px; font:inherit; font-size:16px; border:1px solid #748f83; border-radius:8px }
 .lot-tool output { grid-column:1/-1; font-weight:bold; color:var(--blue) }
 .lots strong { color:var(--blue) }
+
+#guides { margin-top:48px; scroll-margin-top:20px }
+#guides h3 { margin-top:12px }
+
+@media(min-width:801px){ #guides .notes { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:32px } #guides h3 { min-height:0 } }

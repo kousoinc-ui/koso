@@ -19,7 +19,7 @@
 <body>
 <header class="banner">
   <a href="/" class="logo"><img src="/journal-logo.png" width="2172" height="724" alt="ペットOEMジャーナル"></a>
-  <nav aria-label="主要メニュー"><a href="/supplement-oem-comparison.html">メーカー比較</a><a href="/#notebook">企画ノート</a><a href="/#about">本誌について</a></nav>
+  <nav aria-label="主要メニュー"><a href="/#guides">メーカー比較</a><a href="/#notebook">企画ノート</a><a href="/#about">本誌について</a></nav>
 </header>
 <main>    <article>
       <header class="inside mast">
@@ -98,6 +98,7 @@
           <h2>小ロットの条件をそろえるには？</h2>
           <p>「何個から作れますか」と聞く前に、1回分の小袋と、販売用の外袋を区別しましょう。例えば、同じ1,500包でも、5包入りなら300袋、15包入りなら100袋です。これは計算例で、各社の最低発注数を示すものではありません。</p>
           <p>中身の製造量、個包装の充填数、外袋の印刷枚数を分けて聞くと、余る包材や次回発注の条件も見えてきます。費用は要問い合わせです。試作・包材・納品のどこまで見積もりに含むかも確認しましょう。</p>
+          <a class="more" href="/pet-food-oem-comparison.html">ペットフードOEMメーカー比較10選｜ドライ・ウェット・おやつで探す →</a><br>
           <a class="more" href="/small-lot-oem.html">小ロットで始めるには？ 製造・小分け4社の条件を比較する →</a>
         </section>
         <section>
@@ -124,26 +125,7 @@
         <a class="button" href="https://kouso-inc.com/pet-supplement-oem.html#pet-contact">酵素株式会社の相談フォームへ ↗</a>
       </div>
     </aside>
-    <script>
-      const filters = document.querySelector('.filters');
-      const companies = document.querySelectorAll('tr[data-topics]');
-      filters.hidden = false;
-      filters.addEventListener('click', event => {
-        const button = event.target.closest('button');
-        if (!button) return;
-        const panel = filters.parentElement;
-        const pinned = panel.getBoundingClientRect().top < 0;
-        const topic = button.textContent;
-        for (const item of filters.children) item.setAttribute('aria-pressed', String(item === button));
-        let count = 0;
-        for (const row of companies) {
-          row.hidden = topic !== 'すべて' && !row.dataset.topics.split(' ').includes(topic);
-          if (!row.hidden) count++;
-        }
-        document.querySelector('caption').textContent = topic + '　' + count + '社を表示';
-        if (pinned) panel.scrollIntoView({block:'start', behavior:'instant'});
-      });
-    </script>
+    <script src="/comparison.js"></script>
 </main>
 <footer>
   <div><a class="logo" href="/"><img src="/journal-logo.png" width="2172" height="724" alt="ペットOEMジャーナル"></a>
