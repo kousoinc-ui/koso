@@ -1,6 +1,6 @@
 const estimate = document.querySelector('.estimate');
 const [animal, shape, pack, quantity] = estimate.querySelectorAll('select,input');
-const letter = estimate.nextElementSibling;
+const letter = document.querySelector("#request blockquote");
 function updateEstimate() {
   const valid = quantity.validity.valid;
   document.querySelector('.copy-tools button').disabled = !valid;
