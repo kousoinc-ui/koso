@@ -178,3 +178,5 @@ h1,h2,h3,nav { font-weight:800 }
 
 #guides { margin-top:48px; scroll-margin-top:20px }
 #guides h3 { margin-top:12px }
+
+@media(min-width:801px){ #guides .notes { grid-template-columns:repeat(2,minmax(0,1fr)); row-gap:32px } #guides h3 { min-height:0 } }
