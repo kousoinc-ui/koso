@@ -27,3 +27,18 @@ if (tools && navigator.clipboard?.writeText) {
     }
   });
 }
+
+const lotTool = document.querySelector('.lot-tool');
+if (lotTool) {
+  const fields = [...lotTool.querySelectorAll('input')];
+  function updateLots() {
+    const [bags, portions] = fields.map(field => field.valueAsNumber);
+    lotTool.querySelector('output').textContent =
+      fields.every(field => field.value && field.validity.valid)
+        ? `外袋 ${bags.toLocaleString('ja-JP')}枚 ／ 個包装 ${(bags * portions).toLocaleString('ja-JP')}包`
+        : '1〜999,999の整数を入力してください。';
+  }
+  lotTool.addEventListener('input', updateLots);
+  updateLots();
+  lotTool.hidden = false;
+}
