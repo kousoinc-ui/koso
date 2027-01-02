@@ -11,23 +11,6 @@ if (motion.matches && 'IntersectionObserver' in window) {
     .forEach(section => observer.observe(section));
 }
 
-const tools = document.querySelector('.copy-tools');
-if (tools && navigator.clipboard?.writeText) {
-  tools.hidden = false;
-  const status = tools.querySelector('[role=status]');
-  let timer;
-  tools.querySelector('button').addEventListener('click', async () => {
-    clearTimeout(timer);
-    try {
-      await navigator.clipboard.writeText(tools.previousElementSibling.textContent.trim());
-      status.textContent = 'コピーしました';
-      timer = setTimeout(() => { status.textContent = ''; }, 3000);
-    } catch {
-      status.textContent = '上の例文を選択してコピーしてください。';
-    }
-  });
-}
-
 const lotTool = document.querySelector('.lot-tool');
 if (lotTool) {
   const fields = [...lotTool.querySelectorAll('input')];
